@@ -1,0 +1,2528 @@
+{
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.79 Safari/537.36",
+  "cases": [
+    {
+      "area": "Document",
+      "name": "Window identity",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Document prototype",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "HTML prototype",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Node constants",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Readiness",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Character set",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Root",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Body",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Document title",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Identity",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Missing node",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Containment",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Ancestors",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Text nodes",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Children",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Document",
+      "name": "Siblings",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Attribute prefix",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Multi class",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Type query",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Child combinator",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Sibling combinator",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Closest",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Matching",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Nth child",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Selector list",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Selector union",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Structural filter",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Invalid syntax",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Selectors",
+      "name": "Static results",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Creation",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Comment",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Text escaping",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Markup parsing",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Append",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Append mix",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Prepend",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Insert before",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Replace child",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Replace all",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Removal",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Move node",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Deep clone",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Shallow clone",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Fragment",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Cycle prevention",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Missing child",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Read after replacement",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Mutation",
+      "name": "Text change",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Attribute case",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Toggle boolean",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Reflected boolean",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Identity update",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Attribute names",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Token list",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Token replace",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Token force",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Token error",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Token iterator",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Dataset getter",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Dataset setter",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Dataset deletion",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Style property",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Style custom",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Attributes",
+      "name": "Focus",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Event constructor",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Event target",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Phases",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Event path",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Cancel dispatch",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "No cancellation",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Passive",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Stop bubbling",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Stop immediate",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Once reentrant",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Remove listener",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Duplicate listener",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Object listener",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Handler property",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Custom details",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Abort signal",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Abort listener",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Microtasks",
+      "name": "Promise chaining",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Microtasks",
+      "name": "Microtask ordering",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Microtasks",
+      "name": "Mutation delivery",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Microtasks",
+      "name": "Attribute records",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Microtasks",
+      "name": "Child records",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Microtasks",
+      "name": "Character records",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Microtasks",
+      "name": "Disconnect",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "URL resolution",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Parse failure",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Origin",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Unicode host",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "URL update",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Params",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Parameter order",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Parameter iteration",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Parameter update",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "URLs",
+      "name": "Linked parameters",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Base64",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Base64 failure",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Unicode",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Encode into",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Decode failure",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Legacy decoder",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Byte order mark",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Header casing",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Header deletion",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Response status",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Response JSON",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Response bytes",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Response clone",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Encoding and responses",
+      "name": "Consume once",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "Live children",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "Live nodes",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "Live tag query",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "Live class query",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "Named lookup",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "Indexed keys",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "List callbacks",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Collections",
+      "name": "List iteration",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Event edge cases",
+      "name": "Reentrant click",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Event edge cases",
+      "name": "Disabled click",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Event edge cases",
+      "name": "Abort and relisten",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Event edge cases",
+      "name": "Removal during dispatch",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Event edge cases",
+      "name": "Frozen event path",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Response edge cases",
+      "name": "Header iteration",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Response edge cases",
+      "name": "Null body",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Response edge cases",
+      "name": "Invalid JSON",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Fragment parsing",
+      "name": "Table context",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Fragment parsing",
+      "name": "Textarea context",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Fragment parsing",
+      "name": "Nested template",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Fragment parsing",
+      "name": "Inert scripts",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Scope selector",
+      "result": {
+        "value": 2
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Live class query after edit",
+      "result": {
+        "value": [
+          1,
+          "B"
+        ]
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "ID after moving a duplicate",
+      "result": {
+        "value": "copy"
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Element traversal",
+      "result": {
+        "value": [
+          "button",
+          "span",
+          "span"
+        ]
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Replace all with mixed nodes",
+      "result": {
+        "value": [
+          "firstRunlast",
+          true
+        ]
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Adjacent HTML insertion",
+      "result": {
+        "value": "<em>ok</em>"
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Namespaced SVG element",
+      "result": {
+        "value": [
+          "http://www.w3.org/2000/svg",
+          "svg"
+        ]
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Set outerHTML",
+      "result": {
+        "value": [
+          false,
+          "I"
+        ]
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Normalize adjacent text nodes",
+      "result": {
+        "value": [
+          1,
+          "AB"
+        ]
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Fragment transfer",
+      "result": {
+        "value": [
+          0,
+          "xRun"
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Checkbox click",
+      "result": {
+        "value": [
+          true,
+          [
+            "click",
+            "input",
+            "change"
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Disabled button",
+      "result": {
+        "value": 0
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Initial button type",
+      "result": {
+        "value": "submit"
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Input value versus attribute",
+      "result": {
+        "value": [
+          "edited",
+          "original"
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Textarea initial text",
+      "result": {
+        "value": "note"
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Radio button exclusion",
+      "result": {
+        "value": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Required input validity",
+      "result": {
+        "value": false
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Trimmed document title",
+      "result": {
+        "value": [
+          "New Page",
+          "  New   Page  "
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Selected option",
+      "result": {
+        "value": "2"
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Focus and blur",
+      "result": {
+        "value": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Class token replacement",
+      "result": {
+        "value": [
+          "primary",
+          "go",
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Dataset enumeration",
+      "result": {
+        "value": [
+          [
+            "extraInfo",
+            "ok"
+          ],
+          [
+            "userId",
+            "9"
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Remove CSS property",
+      "result": {
+        "value": [
+          "3px",
+          ""
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Reject invalid CSS",
+      "result": {
+        "value": ""
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Expand CSS shorthand",
+      "result": {
+        "value": [
+          "2px",
+          "1px"
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Style priority",
+      "result": {
+        "value": [
+          "red",
+          "important"
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Dataset dash validation",
+      "result": {
+        "error": "SyntaxError"
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Boolean attribute in HTML",
+      "result": {
+        "value": [
+          true,
+          ""
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Computed display",
+      "result": {
+        "value": "block"
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Input attribute name case",
+      "result": {
+        "value": [
+          "5",
+          true
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Property handler order",
+      "result": {
+        "value": [
+          "first",
+          "second"
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Click event interface",
+      "result": {
+        "value": [
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Bubbling after removal",
+      "result": {
+        "value": [
+          "parent"
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Abort listener before click",
+      "result": {
+        "value": 0
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Cancel through returnValue",
+      "result": {
+        "value": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Stop through cancelBubble",
+      "result": {
+        "value": [
+          1
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Target phase order",
+      "result": {
+        "value": [
+          "capture",
+          "bubble"
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Default abort reason",
+      "result": {
+        "value": [
+          "AbortError",
+          true
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Recursive click guard",
+      "result": {
+        "value": 1
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Add listener during dispatch",
+      "result": {
+        "value": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Append record grouping",
+      "result": {
+        "value": [
+          3
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Replace child records",
+      "result": {
+        "value": [
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Sibling metadata",
+      "result": {
+        "value": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Attribute history",
+      "result": {
+        "value": [
+          "go",
+          "a"
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Subtree removed before checkpoint",
+      "result": {
+        "value": [
+          "childList",
+          "attributes"
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Observer and promise order",
+      "result": {
+        "value": [
+          "before",
+          "observer",
+          "after"
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Promise before timer",
+      "result": {
+        "value": [
+          "promise",
+          "timer"
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Cancel a pending timeout",
+      "result": {
+        "value": 0
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Interval self-cancellation",
+      "result": {
+        "value": 3
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Microtasks between tasks",
+      "result": {
+        "value": [
+          "first",
+          "micro",
+          "second"
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Resolve path and query",
+      "result": {
+        "value": "https://example.net/c?x=1#f"
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Default port and host",
+      "result": {
+        "value": "example.org"
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Relative anchor",
+      "result": {
+        "value": "/next"
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Linked search update",
+      "result": {
+        "value": [
+          "?z=2&z=3",
+          [
+            "2",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Parameter iterator after append",
+      "result": {
+        "value": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Delete during forEach",
+      "result": {
+        "value": [
+          [
+            "a",
+            "c"
+          ],
+          "b=2"
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Numeric key in record",
+      "result": {
+        "value": "2=two&a=x"
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Stable sort with repeated keys",
+      "result": {
+        "value": "a=3&a=2&b=1"
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "International domain",
+      "result": {
+        "value": "https://xn--bcher-kva.example/stra%C3%9Fe"
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Invalid base URL",
+      "result": {
+        "value": false
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "UTF-8 round trip",
+      "result": {
+        "value": "বাংলা 🔎"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Streaming split UTF-8",
+      "result": {
+        "value": [
+          "",
+          "€"
+        ]
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Decode a DataView",
+      "result": {
+        "value": "AB"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Destination too small",
+      "result": {
+        "value": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "UTF-16LE decoder",
+      "result": {
+        "value": "AB"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Fatal UTF-8 error",
+      "result": {
+        "error": "TypeError"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Base64 ignores whitespace",
+      "result": {
+        "value": "a"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Forgiving Base64 trailing bits",
+      "result": {
+        "value": "a"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Unpaired surrogate replacement",
+      "result": {
+        "value": [
+          239,
+          191,
+          189
+        ]
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Legacy replacement characters",
+      "result": {
+        "value": "€™"
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Supplied JSON response",
+      "result": {
+        "value": [
+          200,
+          42
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Unregistered same-origin GET",
+      "result": {
+        "value": [
+          200,
+          42
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Same-origin POST",
+      "result": {
+        "value": [
+          200,
+          "hello"
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Data URL request",
+      "result": {
+        "value": "hello"
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Binary response body",
+      "result": {
+        "value": [
+          65,
+          66
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Cloned response",
+      "result": {
+        "value": [
+          "abc",
+          "abc",
+          true
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Header normalization",
+      "result": {
+        "value": [
+          "one, two",
+          [
+            "x-a"
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Pre-aborted GET",
+      "result": {
+        "error": "AbortError"
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Static JSON constructor",
+      "result": {
+        "value": [
+          "application/json",
+          7
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Request with URL object",
+      "result": {
+        "value": 42
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Scope nested descendant",
+      "result": {
+        "value": 2
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Insert at four positions",
+      "result": {
+        "value": "beforebeginafterbeginRunbeforeendafterendAB"
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Detached outerHTML",
+      "result": {
+        "value": "P"
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "SVG mixed case",
+      "result": {
+        "value": [
+          "linearGradient",
+          "http://www.w3.org/2000/svg",
+          "0 0 1 1",
+          null,
+          true
+        ]
+      }
+    },
+    {
+      "area": "DOM and selectors",
+      "name": "Adjacent syntax error",
+      "result": {
+        "error": "SyntaxError"
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Canceled checkbox",
+      "result": {
+        "value": [
+          true,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Radio cancel restores group",
+      "result": {
+        "value": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Reset edited value",
+      "result": {
+        "value": [
+          "A",
+          true
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Select by value and index",
+      "result": {
+        "value": [
+          1,
+          "A",
+          true
+        ]
+      }
+    },
+    {
+      "area": "Forms and element state",
+      "name": "Required custom validation",
+      "result": {
+        "value": [
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Invalid color preserves prior",
+      "result": {
+        "value": "green"
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Three-side padding",
+      "result": {
+        "value": [
+          "1px",
+          "2px",
+          "3px",
+          "2px"
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Author cascade",
+      "result": {
+        "value": "flex"
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Live computed style",
+      "result": {
+        "value": [
+          "grid",
+          "none"
+        ]
+      }
+    },
+    {
+      "area": "Attributes and style",
+      "name": "Inherited CSS variable",
+      "result": {
+        "value": "rgb(255, 0, 0)"
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Reassign click property",
+      "result": {
+        "value": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Registration independent of property",
+      "result": {
+        "value": 3
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Removing click property",
+      "result": {
+        "value": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "Synthetic mouse coordinates",
+      "result": {
+        "value": [
+          10,
+          20,
+          0,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Events",
+      "name": "DOMException shape",
+      "result": {
+        "value": [
+          "AbortError",
+          "cancel",
+          20,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Fragment records",
+      "result": {
+        "value": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Replace all records",
+      "result": {
+        "value": [
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Previous and next insertion",
+      "result": {
+        "value": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Detached after notification",
+      "result": {
+        "value": [
+          "childList",
+          "attributes"
+        ]
+      }
+    },
+    {
+      "area": "Observers and timing",
+      "name": "Character data metadata",
+      "result": {
+        "value": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Mutate live iterator via URL",
+      "result": {
+        "value": [
+          [
+            "x",
+            "1"
+          ],
+          [
+            "z",
+            "6"
+          ]
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Set while iterating",
+      "result": {
+        "value": [
+          "9",
+          "2"
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Skip non-enumerable record members",
+      "result": {
+        "value": "x=1"
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Encoded plus signs",
+      "result": {
+        "value": [
+          [
+            "lang",
+            "C++"
+          ],
+          [
+            "msg",
+            "a b"
+          ]
+        ]
+      }
+    },
+    {
+      "area": "URL and parameters",
+      "name": "Delete just one repeated value",
+      "result": {
+        "value": "a=2"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Offset DataView",
+      "result": {
+        "value": "ab"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Flush partial multibyte",
+      "result": {
+        "value": [
+          "�",
+          "A"
+        ]
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Split byte order mark",
+      "result": {
+        "value": "B"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Typed array snapshot",
+      "result": {
+        "value": "BC"
+      }
+    },
+    {
+      "area": "Text and bytes",
+      "name": "Malformed Base64 padding",
+      "result": {
+        "error": "InvalidCharacterError"
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "HTTP byte response",
+      "result": {
+        "value": [
+          0,
+          255,
+          128,
+          7
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "HTTP error body",
+      "result": {
+        "value": [
+          404,
+          false,
+          "missing"
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Base64 data URL",
+      "result": {
+        "value": [
+          "text/plain",
+          "Hi"
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "Response.json with status",
+      "result": {
+        "value": [
+          201,
+          "test",
+          "{\"name\":\"ok\"}"
+        ]
+      }
+    },
+    {
+      "area": "Fetch and responses",
+      "name": "POST typed array",
+      "result": {
+        "value": "AB"
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Form control interfaces",
+      "result": {
+        "value": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Live form elements",
+      "result": {
+        "value": [
+          true,
+          1,
+          2,
+          true,
+          2
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Disabled fieldset and legend",
+      "result": {
+        "value": [
+          true,
+          [
+            [
+              "start",
+              "yes"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Successful controls",
+      "result": {
+        "value": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            [
+              "k",
+              "A"
+            ],
+            [
+              "k",
+              "B"
+            ],
+            [
+              "y",
+              "on"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Click submitter",
+      "result": {
+        "value": [
+          true,
+          true,
+          true,
+          true,
+          [
+            [
+              "k",
+              "ok"
+            ],
+            [
+              "go",
+              "save"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Invalid events reach each input",
+      "result": {
+        "value": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Request submit without submitter",
+      "result": {
+        "value": [
+          true,
+          "NotFoundError"
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Reset button and cancellation",
+      "result": {
+        "value": [
+          "edit",
+          "default"
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Select multiple entries",
+      "result": {
+        "value": [
+          "a",
+          "z"
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Explicit form owner",
+      "result": {
+        "value": [
+          true,
+          2,
+          [
+            [
+              "i",
+              "1"
+            ],
+            [
+              "o",
+              "2"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "FormData edits",
+      "result": {
+        "value": [
+          true,
+          null,
+          [
+            [
+              "x",
+              "Z"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "area": "Form submission",
+      "name": "Submit encoded response",
+      "result": {
+        "value": "q=a+b%2Bc&q=2"
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Open root identity",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Closed root boundary",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Duplicate attachment",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Invalid host element",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Selector isolation",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Connected and composed roots",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Default and named slots",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Flatten fallback",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Slot reassignment",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Coalesced slotchange",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Composed click retargeting",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Closed composed path",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Non-composed event",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Scoped style",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Nested shadow focus",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Detached host",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Shadow cycle guard",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Shadow DOM",
+      "name": "Light observer isolation",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Request URL and headers",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Request clone and consume",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Follow redirect",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Reject redirect",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Manual redirect",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Preserve POST on 307",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Session cookie and credentials omit",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "HTTP response properties",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "XHR JSON",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "XHR POST and headers",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "XHR abort before dispatch",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "XHR binary",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Secure registration context",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Cache write and match",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Cache addAll",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Cache delete",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Atomic cache fill",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Scope restriction",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Script MIME rejection",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Read bytes and release lock",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Locked stream rejects clone",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Response redirect constructor",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Network",
+      "name": "Response error constructor",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "JavaScript",
+      "name": "Async lexical redeclaration",
+      "result": {
+        "value": true
+      }
+    },
+    {
+      "area": "Cache and worker",
+      "name": "Service worker intercept",
+      "result": {
+        "value": true
+      }
+    }
+  ],
+  "version": "Chromium 156.0.8078.79"
+}

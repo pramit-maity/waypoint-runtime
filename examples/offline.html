@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Starting</title>
+<body><div id="shop"><strong slot="label">Tea counter</strong></div>
+<script>
+const root = document.querySelector("#shop").attachShadow({mode: "open"});
+root.innerHTML = '<slot name="label"></slot> <output></output>';
+navigator.serviceWorker.onmessage = e => console.log(e.data.echo);
+navigator.serviceWorker.register("/worker.js").then(async reg => {
+    reg.active.postMessage("Registration complete");
+    const answer = await fetch("/menu");
+    const item = await answer.json();
+    document.title = root.querySelector("output").textContent = item.item + " ₹" + item.price;
+    console.log(root.querySelector("slot").assignedElements()[0].textContent, document.title);
+}).catch(e => console.log(e.name, e.message));
+</script></body></html>

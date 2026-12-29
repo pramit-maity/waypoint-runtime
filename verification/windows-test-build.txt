@@ -1,0 +1,7 @@
+   Compiling waypoint-runtime v0.3.0 (/browser-runtime)
+    Finished `release` profile [optimized] target(s) in 24.22s
+  Executable unittests src/lib.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-runtime/70d5c19673f55497/out/waypoint_runtime-70d5c19673f55497.exe)
+  Executable unittests src/main.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-runtime/f461d31ce690d6b9/out/waypoint_runtime-f461d31ce690d6b9.exe)
+  Executable tests/runtime.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-runtime/9d0267ac8eec35b1/out/runtime-9d0267ac8eec35b1.exe)
+  Executable tests/v2.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-runtime/021d7dc6b28a3ad7/out/v2-021d7dc6b28a3ad7.exe)
+  Executable tests/v3.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-runtime/084f3063f1a8b8b6/out/v3-084f3063f1a8b8b6.exe)

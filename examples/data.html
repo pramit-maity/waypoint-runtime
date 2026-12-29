@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Resource test</title>
+<body><button id="load">Load local data</button><output>Waiting</output>
+<script>
+document.querySelector("#load").addEventListener("click", async () => {
+    const response = await fetch("/items.json");
+    if (!response.ok) throw new Error("Unexpected status " + response.status);
+    const items = await response.json();
+    const price = items.reduce((sum, item) => sum + item.price * item.count, 0);
+    const output = document.querySelector("output");
+    output.textContent = new Intl.NumberFormat("en-IN", {style:"currency",currency:"INR"}).format(price);
+    console.log(output.textContent);
+});
+</script></body></html>

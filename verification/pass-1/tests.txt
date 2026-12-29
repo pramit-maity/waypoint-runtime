@@ -1,0 +1,83 @@
+   Compiling waypoint-runtime v0.3.0 (/browser-runtime)
+    Finished `test` profile [unoptimized] target(s) in 8.44s
+     Running unittests src/lib.rs (target/debug/build/waypoint-runtime/cdfa3c7183cf0537/out/waypoint_runtime-cdfa3c7183cf0537)
+
+running 2 tests
+test fetch::tls_tests::https_negotiates_h2_and_reads_data ... ok
+test fetch::tls_tests::local_https_checks_certificate_trust_and_body ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+
+     Running unittests src/main.rs (target/debug/build/waypoint-runtime/ecd43f8b994a7719/out/waypoint_runtime-ecd43f8b994a7719)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/runtime.rs (target/debug/build/waypoint-runtime/6710be5379e33565/out/runtime-6710be5379e33565)
+
+running 24 tests
+test abort_before_delivery_and_dont_cancel_fetch_by_timer_id ... ok
+test base_url_and_location ... ok
+test built_in_smoke_test ... ok
+test cli_parse_opt_in_and_no_overwrite ... ok
+test delayed_fetch_and_gc ... ok
+test external_classic_and_defer ... ok
+test handler_failure_does_not_break_dispatch ... ok
+test host_click_and_disabled_button ... ok
+test input_limits ... ok
+test interval_cancel_from_callback_and_frame_time ... ok
+test isolated_instances ... ok
+test matching_probes ... ok
+test modules_share_cache_and_document ... ok
+test observer_reentry_and_detached_node ... ok
+test one_shot_lifecycle_and_scripts ... ok
+test ready_state_events_straddle_defer ... ok
+test reject_deep_and_overlarge_markup_before_replacement ... ok
+test repeated_mutations_consistent ... ok
+test request_policy_and_missing_resources ... ok
+test response_status_and_limits ... ok
+test retains_tasks_when_budget_reached ... ok
+test script_failure_does_not_stop_page ... ok
+test task_error_does_not_discard_next_task ... ok
+test task_microtask_and_timer_order ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.72s
+
+     Running tests/v2.rs (target/debug/build/waypoint-runtime/20e0e07fd91804e4/out/v2-20e0e07fd91804e4)
+
+running 7 tests
+test canceled_submit_click_and_nested_reset ... ok
+test extended_comparison_with_local_server ... ok
+test live_query_values_survive_mutation_and_gc ... ok
+test multipart_snapshot_normalizes_lines_and_escapes_names ... ok
+test network_needs_explicit_origin ... ok
+test registered_resource_keeps_priority_while_online ... ok
+test rejected_requests_never_reach_a_socket ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.81s
+
+     Running tests/v3.rs (target/debug/build/waypoint-runtime/f740d384afd9fc71/out/v3-f740d384afd9fc71)
+
+running 12 tests
+test bounded_reader_chunks_and_cancel ... ok
+test cors_denial_opaque_and_no_cross_origin_credentials ... ok
+test cors_preflight_and_header_filter ... ok
+test failed_install_and_scope_checks ... ok
+test offline_socket_fails_without_connecting ... ok
+test open_without_scripting_and_offline_override ... ok
+test page_navigation_classic_nested_module_and_gzip ... ok
+test process_policy_and_default_network ... ok
+test script_headers_and_redirects_rechecked ... ok
+test v3_probes ... ok
+test websocket_echo_through_sandbox ... ok
+test worker_replies_after_transport_shutdown_and_has_no_dom ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.59s
+
+   Doc-tests waypoint_runtime
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

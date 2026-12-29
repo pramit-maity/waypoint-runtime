@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8">
+<title>Waypoint reference check</title>
+<style>body{font:16px system-ui;max-width:60rem;margin:3rem auto;color:#16233d;background:#f8fafc}pre{white-space:pre-wrap}iframe{position:absolute;left:-10000px}</style>
+<h1>Waypoint reference check</h1>
+<p id="status">Preparing cases…</p>
+<pre id="result"></pre>
+<script>
+(async()=>{
+ const read=async path=>(await fetch(path)).json();
+ const [base,extra,follow,prelude]=await Promise.all([read('/cases.json'),read('/extended.json'),read('/followup.json'),fetch('/prelude.js').then(r=>r.text())]);
+ const expanded=[...extra,...follow,...(await read("/features.json")).map(test=>({...test,reference:{value:true}}))];
+ const suite=base.map(([area,name,code])=>({area,name,code})).concat(expanded.map(({area,name,body})=>({area,name,
+  code:'(async()=>{'+prelude+'\n'+body+'\n})().then(v=>({value:v===undefined?{undefined:true}:v}),e=>({error:e.name||String(e)}))'})));
+ const cases=[];
+ for(const [index,{area,name,code}] of suite.entries()){
+   document.querySelector('#status').textContent='Running '+(index+1)+' of '+suite.length;
+   const f=document.createElement('iframe');
+   const loaded=new Promise(resolve=>f.onload=resolve);f.src='/fixture.html';document.body.appendChild(f);await loaded;
+   let timer;
+   try{
+    const raw=await Promise.race([f.contentWindow.eval(code),new Promise((_,reject)=>timer=setTimeout(()=>reject(Error('timeout')),8000))]);
+    cases.push({area,name,result:index<base.length?{value:raw}:raw});
+   }catch(e){cases.push({area,name,result:{harnessError:String(e)}})}
+   finally{clearTimeout(timer);f.remove()}
+ }
+ const bad=cases.filter(({result},i)=>{
+    const ref=expanded[i-base.length];
+    const expected=ref?[ref.reference,ref.chromium].filter(Boolean):[{value:true}];
+    return !expected.some(v=>JSON.stringify(result)===JSON.stringify(v))
+ });
+ document.querySelector('#status').textContent=(cases.length-bad.length)+' of '+cases.length+' match a recorded browser result.';
+ document.querySelector('#result').textContent=JSON.stringify({ua:navigator.userAgent,cases},null,2)
+})().catch(e=>document.querySelector('#status').textContent=String(e));
+</script>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Form test</title>
+<style>form output { color: #18704b }</style>
+<form>
+  <label>City <input name="city" value="New Delhi" required></label>
+  <label><input type="checkbox" name="express" value="yes" checked> Express</label>
+  <button id="send" type="submit" name="action" value="search">Search</button>
+  <output>Waiting</output>
+</form>
+<script>
+const form = document.querySelector("form");
+form.addEventListener("submit", event => {
+    event.preventDefault();
+    const fields = new FormData(form, event.submitter);
+    const result = form.querySelector(":scope > output");
+    result.textContent = new URLSearchParams(fields).toString();
+    console.log(result.textContent, getComputedStyle(result).color);
+});
+</script></html>

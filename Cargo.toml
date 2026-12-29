@@ -1,0 +1,49 @@
+[package]
+name = "waypoint-runtime"
+version = "0.5.0"
+edition = "2024"
+publish = false
+description = "Independent Web APIs and document host for Waypoint JS"
+
+[dependencies]
+waypoint-js = { path = "../browser-js" }
+boa_engine = {path = "../browser-js/vendor/boa_engine", features=["annex-b","experimental","intl_bundled","system-time-zone"]}
+boa_gc = "=0.22.0"
+dom_query = {path = "vendor/dom_query", default-features=false}
+html5ever = "=0.40.1"
+url = "2"
+serde_json = "1"
+serde = {version="1",features=["derive"]}
+base64 = "0.22"
+encoding_rs = "0.8"
+
+reqwest = {version="0.12", default-features=false, features=["rustls-tls-webpki-roots-no-provider","blocking","http2","gzip","brotli","deflate","cookies"]}
+webpki-roots="1"
+tungstenite = "=0.28.0"
+rustls-rustcrypto = "=0.0.2-alpha"
+csscolorparser = "=0.7.2"
+data-url = "0.3"
+getrandom = "0.4"
+
+rustls = { version = "=0.23.49", default-features = false, features = ["std"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc="0.2"
+[target.'cfg(windows)'.dependencies]
+windows-sys={ version="0.61", features=["Win32_Foundation","Win32_Security","Win32_Security_Authorization","Win32_System_Threading","Win32_System_JobObjects","Win32_System_Memory","Win32_System_Diagnostics_Debug"] }
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.release]
+opt-level = 1
+strip = true
+codegen-units = 128
+
+[dev-dependencies]
+h2="0.4"
+http="1"
+tokio={version="1",features=["rt","time","net"]}
+tokio-rustls={version="0.26",default-features=false}
+flate2="1"

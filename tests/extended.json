@@ -1,0 +1,1212 @@
+[
+  {
+    "name": "Scope selector",
+    "area": "DOM and selectors",
+    "body": "return s.querySelectorAll(':scope > span').length",
+    "original": {
+      "value": 0
+    },
+    "reference": {
+      "value": 2
+    }
+  },
+  {
+    "name": "Live class query after edit",
+    "area": "DOM and selectors",
+    "body": "const q=m.getElementsByClassName('item');q[0].className='changed';return [q.length,q[0].textContent]",
+    "original": {
+      "value": [
+        1,
+        "B"
+      ]
+    },
+    "reference": {
+      "value": [
+        1,
+        "B"
+      ]
+    }
+  },
+  {
+    "name": "ID after moving a duplicate",
+    "area": "DOM and selectors",
+    "body": "const z=b.cloneNode(true);z.textContent='copy';m.prepend(z);return d.getElementById('go').textContent",
+    "original": {
+      "value": "copy"
+    },
+    "reference": {
+      "value": "copy"
+    }
+  },
+  {
+    "name": "Element traversal",
+    "area": "DOM and selectors",
+    "body": "return [...s.children].map(x=>x.localName)",
+    "original": {
+      "value": [
+        "button",
+        "span",
+        "span"
+      ]
+    },
+    "reference": {
+      "value": [
+        "button",
+        "span",
+        "span"
+      ]
+    }
+  },
+  {
+    "name": "Replace all with mixed nodes",
+    "area": "DOM and selectors",
+    "body": "o.append('before');o.replaceChildren('first',b,'last');return [o.textContent,b.parentNode===o]",
+    "original": {
+      "value": [
+        "firstRunlast",
+        true
+      ]
+    },
+    "reference": {
+      "value": [
+        "firstRunlast",
+        true
+      ]
+    }
+  },
+  {
+    "name": "Adjacent HTML insertion",
+    "area": "DOM and selectors",
+    "body": "b.insertAdjacentHTML('afterend','<em>ok</em>');return b.nextElementSibling.outerHTML",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": "<em>ok</em>"
+    }
+  },
+  {
+    "name": "Namespaced SVG element",
+    "area": "DOM and selectors",
+    "body": "const svg=d.createElementNS('http://www.w3.org/2000/svg','svg');return [svg.namespaceURI,svg.tagName]",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": [
+        "http://www.w3.org/2000/svg",
+        "svg"
+      ]
+    }
+  },
+  {
+    "name": "Set outerHTML",
+    "area": "DOM and selectors",
+    "body": "b.outerHTML='<i id=\"go\">Replaced</i>';return [b.isConnected,d.getElementById('go').tagName]",
+    "original": {
+      "value": [
+        true,
+        "BUTTON"
+      ]
+    },
+    "reference": {
+      "value": [
+        false,
+        "I"
+      ]
+    }
+  },
+  {
+    "name": "Normalize adjacent text nodes",
+    "area": "DOM and selectors",
+    "body": "o.append('A','B');o.normalize();return [o.childNodes.length,o.firstChild.nodeValue]",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": [
+        1,
+        "AB"
+      ]
+    }
+  },
+  {
+    "name": "Fragment transfer",
+    "area": "DOM and selectors",
+    "body": "const f=d.createDocumentFragment();f.append('x',b);o.append(f);return [f.childNodes.length,o.textContent]",
+    "original": {
+      "value": [
+        0,
+        "xRun"
+      ]
+    },
+    "reference": {
+      "value": [
+        0,
+        "xRun"
+      ]
+    }
+  },
+  {
+    "name": "Checkbox click",
+    "area": "Forms and element state",
+    "body": "const e=input('checkbox');let log=[];for(const k of ['click','input','change'])e.addEventListener(k,()=>log.push(k));e.click();return [e.checked,log]",
+    "original": {
+      "value": [
+        false,
+        [
+          "click"
+        ]
+      ]
+    },
+    "reference": {
+      "value": [
+        true,
+        [
+          "click",
+          "input",
+          "change"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "Disabled button",
+    "area": "Forms and element state",
+    "body": "let count=0;b.onclick=()=>count++;b.disabled=true;b.click();return count",
+    "original": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    }
+  },
+  {
+    "name": "Initial button type",
+    "area": "Forms and element state",
+    "body": "return b.type",
+    "original": {
+      "value": ""
+    },
+    "reference": {
+      "value": "submit"
+    }
+  },
+  {
+    "name": "Input value versus attribute",
+    "area": "Forms and element state",
+    "body": "const e=input('text');e.setAttribute('value','original');e.value='edited';return [e.value,e.getAttribute('value')]",
+    "original": {
+      "value": [
+        "edited",
+        "edited"
+      ]
+    },
+    "reference": {
+      "value": [
+        "edited",
+        "original"
+      ]
+    }
+  },
+  {
+    "name": "Textarea initial text",
+    "area": "Forms and element state",
+    "body": "const e=d.createElement('textarea');e.textContent='note';return e.value",
+    "original": {
+      "value": "note"
+    },
+    "reference": {
+      "value": "note"
+    }
+  },
+  {
+    "name": "Radio button exclusion",
+    "area": "Forms and element state",
+    "body": "const x=input('radio'),y=input('radio');x.name=y.name='plan';x.checked=true;y.checked=true;return [x.checked,y.checked]",
+    "original": {
+      "value": [
+        true,
+        true
+      ]
+    },
+    "reference": {
+      "value": [
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "name": "Required input validity",
+    "area": "Forms and element state",
+    "body": "const e=input('text');e.required=true;return e.checkValidity()",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": false
+    }
+  },
+  {
+    "name": "Trimmed document title",
+    "area": "Forms and element state",
+    "body": "d.title='  New   Page  ';return [d.title,d.querySelector('title').textContent]",
+    "original": {
+      "value": [
+        "  New   Page  ",
+        "  New   Page  "
+      ]
+    },
+    "reference": {
+      "value": [
+        "New Page",
+        "  New   Page  "
+      ]
+    }
+  },
+  {
+    "name": "Selected option",
+    "area": "Forms and element state",
+    "body": "o.innerHTML='<select><option value=\"1\">One</option><option value=\"2\" selected>Two</option></select>';return o.firstChild.value",
+    "original": {
+      "value": ""
+    },
+    "reference": {
+      "value": "2"
+    }
+  },
+  {
+    "name": "Focus and blur",
+    "area": "Forms and element state",
+    "body": "b.focus();const before=d.activeElement===b;b.blur();return [before,d.activeElement===d.body]",
+    "original": {
+      "value": [
+        true,
+        true
+      ]
+    },
+    "reference": {
+      "value": [
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "name": "Class token replacement",
+    "area": "Attributes and style",
+    "body": "b.classList.add('a','b');b.classList.replace('b','c');return [...b.classList]",
+    "original": {
+      "value": [
+        "primary",
+        "go",
+        "a",
+        "c"
+      ]
+    },
+    "reference": {
+      "value": [
+        "primary",
+        "go",
+        "a",
+        "c"
+      ]
+    }
+  },
+  {
+    "name": "Dataset enumeration",
+    "area": "Attributes and style",
+    "body": "b.dataset.extraInfo='ok';return Object.entries(b.dataset).sort()",
+    "original": {
+      "value": [
+        [
+          "extraInfo",
+          "ok"
+        ],
+        [
+          "userId",
+          "9"
+        ]
+      ]
+    },
+    "reference": {
+      "value": [
+        [
+          "extraInfo",
+          "ok"
+        ],
+        [
+          "userId",
+          "9"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "Remove CSS property",
+    "area": "Attributes and style",
+    "body": "b.style.marginTop='3px';return [b.style.removeProperty('margin-top'),b.style.marginTop]",
+    "original": {
+      "value": [
+        "3px",
+        ""
+      ]
+    },
+    "reference": {
+      "value": [
+        "3px",
+        ""
+      ]
+    }
+  },
+  {
+    "name": "Reject invalid CSS",
+    "area": "Attributes and style",
+    "body": "b.style.color='not-a-color';return b.style.color",
+    "original": {
+      "value": "not-a-color"
+    },
+    "reference": {
+      "value": ""
+    }
+  },
+  {
+    "name": "Expand CSS shorthand",
+    "area": "Attributes and style",
+    "body": "b.style.margin='1px 2px';return [b.style.marginLeft,b.style.marginBottom]",
+    "original": {
+      "value": [
+        "",
+        ""
+      ]
+    },
+    "reference": {
+      "value": [
+        "2px",
+        "1px"
+      ]
+    }
+  },
+  {
+    "name": "Style priority",
+    "area": "Attributes and style",
+    "body": "b.style.setProperty('color','red','important');return [b.style.getPropertyValue('color'),b.style.getPropertyPriority('color')]",
+    "original": {
+      "value": [
+        "red",
+        "important"
+      ]
+    },
+    "reference": {
+      "value": [
+        "red",
+        "important"
+      ]
+    }
+  },
+  {
+    "name": "Dataset dash validation",
+    "area": "Attributes and style",
+    "body": "b.dataset['a-b']='x';return b.getAttribute('data-a-b')",
+    "original": {
+      "error": "SyntaxError"
+    },
+    "reference": {
+      "error": "SyntaxError"
+    }
+  },
+  {
+    "name": "Boolean attribute in HTML",
+    "area": "Attributes and style",
+    "body": "b.toggleAttribute('hidden',true);return [b.hidden,b.getAttribute('hidden')]",
+    "original": {
+      "value": [
+        true,
+        ""
+      ]
+    },
+    "reference": {
+      "value": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "Computed display",
+    "area": "Attributes and style",
+    "body": "return getComputedStyle(m).display",
+    "original": {
+      "error": "ReferenceError"
+    },
+    "reference": {
+      "value": "block"
+    }
+  },
+  {
+    "name": "Input attribute name case",
+    "area": "Attributes and style",
+    "body": "const e=input('text');e.setAttribute('DATA-AB','5');return [e.dataset.ab,e.hasAttribute('data-ab')]",
+    "original": {
+      "value": [
+        "5",
+        true
+      ]
+    },
+    "reference": {
+      "value": [
+        "5",
+        true
+      ]
+    }
+  },
+  {
+    "name": "Property handler order",
+    "area": "Events",
+    "body": "let log=[];b.onclick=()=>log.push('first');b.addEventListener('click',()=>log.push('second'));b.click();return log",
+    "original": {
+      "value": [
+        "second",
+        "first"
+      ]
+    },
+    "reference": {
+      "value": [
+        "first",
+        "second"
+      ]
+    }
+  },
+  {
+    "name": "Click event interface",
+    "area": "Events",
+    "body": "let r;b.addEventListener('click',e=>r=[typeof MouseEvent==='function'&&e instanceof MouseEvent,e.isTrusted,e.composed]);b.click();return r",
+    "original": {
+      "value": [
+        false,
+        false,
+        false
+      ]
+    },
+    "reference": {
+      "value": [
+        true,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "name": "Bubbling after removal",
+    "area": "Events",
+    "body": "let log=[];s.addEventListener('x',()=>log.push('parent'));b.addEventListener('x',()=>b.remove());b.dispatchEvent(new Event('x',{bubbles:true}));return log",
+    "original": {
+      "value": [
+        "parent"
+      ]
+    },
+    "reference": {
+      "value": [
+        "parent"
+      ]
+    }
+  },
+  {
+    "name": "Abort listener before click",
+    "area": "Events",
+    "body": "const ac=new AbortController();let n=0;b.addEventListener('click',()=>n++,{signal:ac.signal});ac.abort();b.click();return n",
+    "original": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    }
+  },
+  {
+    "name": "Cancel through returnValue",
+    "area": "Events",
+    "body": "const e=new Event('x',{cancelable:true});b.addEventListener('x',e=>e.returnValue=false);return [b.dispatchEvent(e),e.defaultPrevented]",
+    "original": {
+      "value": [
+        true,
+        false
+      ]
+    },
+    "reference": {
+      "value": [
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "name": "Stop through cancelBubble",
+    "area": "Events",
+    "body": "let log=[];s.addEventListener('x',()=>log.push(2));b.addEventListener('x',e=>{log.push(1);e.cancelBubble=true});b.dispatchEvent(new Event('x',{bubbles:true}));return log",
+    "original": {
+      "value": [
+        1,
+        2
+      ]
+    },
+    "reference": {
+      "value": [
+        1
+      ]
+    }
+  },
+  {
+    "name": "Target phase order",
+    "area": "Events",
+    "body": "let log=[];b.addEventListener('x',()=>log.push('bubble'));b.addEventListener('x',()=>log.push('capture'),true);b.dispatchEvent(new Event('x'));return log",
+    "original": {
+      "value": [
+        "capture",
+        "bubble"
+      ]
+    },
+    "reference": {
+      "value": [
+        "capture",
+        "bubble"
+      ]
+    }
+  },
+  {
+    "name": "Default abort reason",
+    "area": "Events",
+    "body": "const ac=new AbortController();ac.abort();return [ac.signal.reason.name,ac.signal.reason instanceof DOMException]",
+    "original": {
+      "error": "ReferenceError"
+    },
+    "reference": {
+      "value": [
+        "AbortError",
+        true
+      ]
+    }
+  },
+  {
+    "name": "Recursive click guard",
+    "area": "Events",
+    "body": "let n=0;b.onclick=()=>{if(++n<4)b.click()};b.click();return n",
+    "original": {
+      "value": 1
+    },
+    "reference": {
+      "value": 1
+    }
+  },
+  {
+    "name": "Add listener during dispatch",
+    "area": "Events",
+    "body": "let log=[];b.addEventListener('x',()=>{log.push(1);b.addEventListener('x',()=>log.push(2))},{once:true});b.dispatchEvent(new Event('x'));b.dispatchEvent(new Event('x'));return log",
+    "original": {
+      "value": [
+        1,
+        2
+      ]
+    },
+    "reference": {
+      "value": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "name": "Append record grouping",
+    "area": "Observers and timing",
+    "body": "const x=watch(o,{childList:true});o.append('x','y','z');return x.takeRecords().map(r=>r.addedNodes.length)",
+    "original": {
+      "value": [
+        1,
+        1,
+        1
+      ]
+    },
+    "reference": {
+      "value": [
+        3
+      ]
+    }
+  },
+  {
+    "name": "Replace child records",
+    "area": "Observers and timing",
+    "body": "const x=watch(s,{childList:true});s.replaceChild(o,b);return x.takeRecords().map(r=>[r.addedNodes.length,r.removedNodes.length])",
+    "original": {
+      "value": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "reference": {
+      "value": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "name": "Sibling metadata",
+    "area": "Observers and timing",
+    "body": "const x=watch(s,{childList:true});b.remove();const r=x.takeRecords()[0];return [r.previousSibling===null,r.nextSibling===s.firstChild]",
+    "original": {
+      "value": [
+        false,
+        false
+      ]
+    },
+    "reference": {
+      "value": [
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "name": "Attribute history",
+    "area": "Observers and timing",
+    "body": "const x=watch(b,{attributeOldValue:true});b.id='a';b.id='b';return x.takeRecords().map(r=>r.oldValue)",
+    "original": {
+      "value": [
+        "go",
+        "a"
+      ]
+    },
+    "reference": {
+      "value": [
+        "go",
+        "a"
+      ]
+    }
+  },
+  {
+    "name": "Subtree removed before checkpoint",
+    "area": "Observers and timing",
+    "body": "const x=watch(m,{subtree:true,childList:true,attributes:true});b.remove();b.title='edited';return x.takeRecords().map(r=>r.type)",
+    "original": {
+      "value": [
+        "childList"
+      ]
+    },
+    "reference": {
+      "value": [
+        "childList",
+        "attributes"
+      ]
+    }
+  },
+  {
+    "name": "Observer and promise order",
+    "area": "Observers and timing",
+    "body": "let log=[];const x=new MutationObserver(()=>log.push('observer'));x.observe(b,{attributes:true});Promise.resolve().then(()=>log.push('before'));b.title='edited';queueMicrotask(()=>log.push('after'));await Promise.resolve();return log",
+    "original": {
+      "value": [
+        "before",
+        "observer",
+        "after"
+      ]
+    },
+    "reference": {
+      "value": [
+        "before",
+        "observer",
+        "after"
+      ]
+    }
+  },
+  {
+    "name": "Promise before timer",
+    "area": "Observers and timing",
+    "body": "let log=[];return await new Promise(r=>{setTimeout(()=>{log.push('timer');r(log)},0);Promise.resolve().then(()=>log.push('promise'))})",
+    "original": {
+      "value": [
+        "promise",
+        "timer"
+      ]
+    },
+    "reference": {
+      "value": [
+        "promise",
+        "timer"
+      ]
+    }
+  },
+  {
+    "name": "Cancel a pending timeout",
+    "area": "Observers and timing",
+    "body": "let n=0;const id=setTimeout(()=>n++,0);clearTimeout(id);await new Promise(r=>setTimeout(r,5));return n",
+    "original": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    }
+  },
+  {
+    "name": "Interval self-cancellation",
+    "area": "Observers and timing",
+    "body": "return await new Promise(r=>{let i=0;const id=setInterval(()=>{if(++i===3){clearInterval(id);r(i)}},2)})",
+    "original": {
+      "value": 3
+    },
+    "reference": {
+      "value": 3
+    }
+  },
+  {
+    "name": "Microtasks between tasks",
+    "area": "Observers and timing",
+    "body": "let log=[];return await new Promise(r=>{setTimeout(()=>{log.push('first');queueMicrotask(()=>log.push('micro'))},0);setTimeout(()=>r(log.concat('second')),0)})",
+    "original": {
+      "value": [
+        "first",
+        "micro",
+        "second"
+      ]
+    },
+    "reference": {
+      "value": [
+        "first",
+        "micro",
+        "second"
+      ]
+    }
+  },
+  {
+    "name": "Resolve path and query",
+    "area": "URL and parameters",
+    "body": "return new URL('../c?x=1#f','https://example.net/a/b').href",
+    "original": {
+      "value": "https://example.net/c?x=1#f"
+    },
+    "reference": {
+      "value": "https://example.net/c?x=1#f"
+    }
+  },
+  {
+    "name": "Default port and host",
+    "area": "URL and parameters",
+    "body": "return new URL('https://EXAMPLE.org:443').host",
+    "original": {
+      "value": "example.org"
+    },
+    "reference": {
+      "value": "example.org"
+    }
+  },
+  {
+    "name": "Relative anchor",
+    "area": "URL and parameters",
+    "body": "const a=d.createElement('a');a.href='./next';return new URL(a.href).pathname",
+    "original": {
+      "value": "/next"
+    },
+    "reference": {
+      "value": "/next"
+    }
+  },
+  {
+    "name": "Linked search update",
+    "area": "URL and parameters",
+    "body": "const u=new URL('https://example.org/?a=b');const p=u.searchParams;u.search='?z=2';p.append('z','3');return [u.search,p.getAll('z')]",
+    "original": {
+      "value": [
+        "?z=2&z=3",
+        [
+          "2",
+          "3"
+        ]
+      ]
+    },
+    "reference": {
+      "value": [
+        "?z=2&z=3",
+        [
+          "2",
+          "3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "Parameter iterator after append",
+    "area": "URL and parameters",
+    "body": "const p=new URLSearchParams('a=1');const it=p.keys();p.append('b','2');return [...it]",
+    "original": {
+      "value": [
+        "a"
+      ]
+    },
+    "reference": {
+      "value": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  {
+    "name": "Delete during forEach",
+    "area": "URL and parameters",
+    "body": "const p=new URLSearchParams('a=1&b=2&c=3');let keys=[];p.forEach((v,k)=>{keys.push(k);p.delete(k)});return [keys,String(p)]",
+    "original": {
+      "value": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        ""
+      ]
+    },
+    "reference": {
+      "value": [
+        [
+          "a",
+          "c"
+        ],
+        "b=2"
+      ]
+    }
+  },
+  {
+    "name": "Numeric key in record",
+    "area": "URL and parameters",
+    "body": "return String(new URLSearchParams({'2':'two',a:'x'}))",
+    "original": {
+      "value": "a=x"
+    },
+    "reference": {
+      "value": "2=two&a=x"
+    }
+  },
+  {
+    "name": "Stable sort with repeated keys",
+    "area": "URL and parameters",
+    "body": "const p=new URLSearchParams('b=1&a=3&a=2');p.sort();return String(p)",
+    "original": {
+      "value": "a=3&a=2&b=1"
+    },
+    "reference": {
+      "value": "a=3&a=2&b=1"
+    }
+  },
+  {
+    "name": "International domain",
+    "area": "URL and parameters",
+    "body": "return new URL('https://bücher.example/straße').href",
+    "original": {
+      "value": "https://xn--bcher-kva.example/stra%C3%9Fe"
+    },
+    "reference": {
+      "value": "https://xn--bcher-kva.example/stra%C3%9Fe"
+    }
+  },
+  {
+    "name": "Invalid base URL",
+    "area": "URL and parameters",
+    "body": "return URL.canParse('next','invalid')",
+    "original": {
+      "value": false
+    },
+    "reference": {
+      "value": false
+    }
+  },
+  {
+    "name": "UTF-8 round trip",
+    "area": "Text and bytes",
+    "body": "return new TextDecoder().decode(new TextEncoder().encode('বাংলা 🔎'))",
+    "original": {
+      "value": "বাংলা 🔎"
+    },
+    "reference": {
+      "value": "বাংলা 🔎"
+    }
+  },
+  {
+    "name": "Streaming split UTF-8",
+    "area": "Text and bytes",
+    "body": "const t=new TextDecoder();return [t.decode(Uint8Array.of(226,130),{stream:true}),t.decode(Uint8Array.of(172))]",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": [
+        "",
+        "€"
+      ]
+    }
+  },
+  {
+    "name": "Decode a DataView",
+    "area": "Text and bytes",
+    "body": "return new TextDecoder().decode(new DataView(Uint8Array.of(65,66).buffer))",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": "AB"
+    }
+  },
+  {
+    "name": "Destination too small",
+    "area": "Text and bytes",
+    "body": "const t=new Uint8Array(3);const z=new TextEncoder().encodeInto('🌍',t);return [z.read,z.written,...t]",
+    "original": {
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "reference": {
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "UTF-16LE decoder",
+    "area": "Text and bytes",
+    "body": "return new TextDecoder('utf-16le').decode(Uint8Array.of(65,0,66,0))",
+    "original": {
+      "value": "AB"
+    },
+    "reference": {
+      "value": "AB"
+    }
+  },
+  {
+    "name": "Fatal UTF-8 error",
+    "area": "Text and bytes",
+    "body": "return new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.of(255))",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "error": "TypeError"
+    }
+  },
+  {
+    "name": "Base64 ignores whitespace",
+    "area": "Text and bytes",
+    "body": "return atob('Y Q ==')",
+    "original": {
+      "value": "a"
+    },
+    "reference": {
+      "value": "a"
+    }
+  },
+  {
+    "name": "Forgiving Base64 trailing bits",
+    "area": "Text and bytes",
+    "body": "return atob('YR==')",
+    "original": {
+      "error": "InvalidCharacterError"
+    },
+    "reference": {
+      "value": "a"
+    }
+  },
+  {
+    "name": "Unpaired surrogate replacement",
+    "area": "Text and bytes",
+    "body": "return [...new TextEncoder().encode('\\ud800')]",
+    "original": {
+      "value": [
+        239,
+        191,
+        189
+      ]
+    },
+    "reference": {
+      "value": [
+        239,
+        191,
+        189
+      ]
+    }
+  },
+  {
+    "name": "Legacy replacement characters",
+    "area": "Text and bytes",
+    "body": "return new TextDecoder('windows-1252').decode(Uint8Array.of(128,153))",
+    "original": {
+      "value": "€™"
+    },
+    "reference": {
+      "value": "€™"
+    }
+  },
+  {
+    "name": "Supplied JSON response",
+    "area": "Fetch and responses",
+    "body": "const r=await fetch('/supplied.json');return [r.status,(await r.json()).n]",
+    "original": {
+      "value": [
+        200,
+        42
+      ]
+    },
+    "reference": {
+      "value": [
+        200,
+        42
+      ]
+    }
+  },
+  {
+    "name": "Unregistered same-origin GET",
+    "area": "Fetch and responses",
+    "body": "const r=await fetch('/server-only.json');return [r.status,(await r.json()).n]",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": [
+        200,
+        42
+      ]
+    }
+  },
+  {
+    "name": "Same-origin POST",
+    "area": "Fetch and responses",
+    "body": "const r=await fetch('/echo',{method:'POST',body:'hello'});return [r.status,await r.text()]",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": [
+        200,
+        "hello"
+      ]
+    }
+  },
+  {
+    "name": "Data URL request",
+    "area": "Fetch and responses",
+    "body": "return await (await fetch('data:text/plain,hello')).text()",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": "hello"
+    }
+  },
+  {
+    "name": "Binary response body",
+    "area": "Fetch and responses",
+    "body": "return [...new Uint8Array(await new Response(Uint8Array.of(65,66)).arrayBuffer())]",
+    "original": {
+      "value": [
+        54,
+        53,
+        44,
+        54,
+        54
+      ]
+    },
+    "reference": {
+      "value": [
+        65,
+        66
+      ]
+    }
+  },
+  {
+    "name": "Cloned response",
+    "area": "Fetch and responses",
+    "body": "const r=new Response('abc');return [await r.clone().text(),await r.text(),r.bodyUsed]",
+    "original": {
+      "value": [
+        "abc",
+        "abc",
+        true
+      ]
+    },
+    "reference": {
+      "value": [
+        "abc",
+        "abc",
+        true
+      ]
+    }
+  },
+  {
+    "name": "Header normalization",
+    "area": "Fetch and responses",
+    "body": "const h=new Headers([['X-A',' one '],['x-a','two']]);return [h.get('X-A'),[...h.keys()]]",
+    "original": {
+      "value": [
+        "one, two",
+        [
+          "x-a"
+        ]
+      ]
+    },
+    "reference": {
+      "value": [
+        "one, two",
+        [
+          "x-a"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "Pre-aborted GET",
+    "area": "Fetch and responses",
+    "body": "const a=new AbortController();a.abort();return await fetch('/supplied.json',{signal:a.signal})",
+    "original": {
+      "error": "AbortError"
+    },
+    "reference": {
+      "error": "AbortError"
+    }
+  },
+  {
+    "name": "Static JSON constructor",
+    "area": "Fetch and responses",
+    "body": "const r=Response.json({a:7});return [r.headers.get('content-type'),(await r.json()).a]",
+    "original": {
+      "error": "TypeError"
+    },
+    "reference": {
+      "value": [
+        "application/json",
+        7
+      ]
+    }
+  },
+  {
+    "name": "Request with URL object",
+    "area": "Fetch and responses",
+    "body": "const r=await fetch(new URL('/supplied.json',d.URL));return (await r.json()).n",
+    "original": {
+      "value": 42
+    },
+    "reference": {
+      "value": 42
+    }
+  }
+]

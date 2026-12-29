@@ -1,0 +1,217 @@
+[
+  {
+    "area": "Shadow DOM",
+    "name": "Open root identity",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});return r.host===h&&r instanceof ShadowRoot&&r instanceof DocumentFragment&&r.mode==='open'&&r===h.shadowRoot"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Closed root boundary",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'closed'});return h.shadowRoot===null&&r.mode==='closed'&&r.host===h"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Duplicate attachment",
+    "body": "const h=d.createElement('div');m.append(h);h.attachShadow({mode:'open'});try{h.attachShadow({mode:'open'})}catch(e){return e.name==='NotSupportedError'}"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Invalid host element",
+    "body": "const h=d.createElement('div');m.append(h);try{b.attachShadow({mode:'open'})}catch(e){return e.name==='NotSupportedError'}"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Selector isolation",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.innerHTML='<i id=\"inner\">x</i>';return r.getElementById('inner')===r.querySelector('i')&&d.getElementById('inner')===null&&!h.innerHTML&&r.innerHTML.includes('inner')"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Connected and composed roots",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.append(b);return b.isConnected&&b.getRootNode()===r&&b.getRootNode({composed:true})===d&&!h.contains(b)"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Default and named slots",
+    "body": "const h=d.createElement('div');m.append(h);h.innerHTML='<i slot=\"x\">1</i>two';const r=h.attachShadow({mode:'open'});r.innerHTML='<slot name=x></slot><slot></slot>';return r.firstChild.assignedElements()[0]===h.firstChild&&h.firstChild.assignedSlot===r.firstChild&&h.lastChild.assignedSlot===r.lastChild&&r.lastChild.assignedNodes()[0].data==='two'"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Flatten fallback",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.innerHTML='<slot><i>fallback</i></slot>';return r.firstChild.assignedNodes().length===0&&r.firstChild.assignedElements({flatten:true})[0].textContent==='fallback'"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Slot reassignment",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.innerHTML='<slot></slot><slot name=x></slot>';h.append(b);b.slot='x';return b.assignedSlot===r.lastChild&&r.firstChild.assignedNodes().length===0"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Coalesced slotchange",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.innerHTML='<slot></slot>';let hits=0;r.addEventListener('slotchange',()=>hits++);h.append(b);h.append('x');await Promise.resolve();return hits===1"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Composed click retargeting",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.append(b);let ok=false;h.onclick=e=>ok=e.target===h&&e.composedPath()[0]===b&&e.eventPhase===2;b.click();return ok"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Closed composed path",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'closed'});r.append(b);let ok=false;h.onclick=e=>ok=e.target===h&&!e.composedPath().includes(b)&&!e.composedPath().includes(r);b.click();return ok"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Non-composed event",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.append(b);let log=[];for(const x of [r,h,d])x.addEventListener('test',()=>log.push(x));b.dispatchEvent(new Event('test',{bubbles:true}));return log.length===1&&log[0]===r"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Scoped style",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.innerHTML='<style>button{color:#114477}</style><button>inside</button>';return getComputedStyle(r.lastChild).color==='rgb(17, 68, 119)'&&getComputedStyle(b).color!=='rgb(17, 68, 119)'"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Nested shadow focus",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.append(b);b.focus();return d.activeElement===h&&r.activeElement===b"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Detached host",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});r.append(b);h.remove();return !b.isConnected&&b.getRootNode({composed:true})===h"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Shadow cycle guard",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});try{r.append(h)}catch(e){return e.name==='HierarchyRequestError'}"
+  },
+  {
+    "area": "Shadow DOM",
+    "name": "Light observer isolation",
+    "body": "const h=d.createElement('div');m.append(h);const r=h.attachShadow({mode:'open'});const w=watch(h,{subtree:true,childList:true});r.append('hi');return w.takeRecords().length===0"
+  },
+  {
+    "area": "Network",
+    "name": "Request URL and headers",
+    "body": "const q=new Request('/echo',{method:'post',body:'hi',headers:{'X-Test':'yes'}});return q.method==='POST'&&q.url===new URL('/echo',location.href).href&&q.headers.get('x-test')==='yes'"
+  },
+  {
+    "area": "Network",
+    "name": "Request clone and consume",
+    "body": "const q=new Request('/echo',{method:'POST',body:'ok'});const clone=q.clone();const r=await fetch(q);return q.bodyUsed&&await r.text()==='ok'&&await clone.text()==='ok'"
+  },
+  {
+    "area": "Network",
+    "name": "Follow redirect",
+    "body": "const r=await fetch('/go');return r.redirected&&r.url.endsWith('/server-only.json')&&(await r.json()).n===42"
+  },
+  {
+    "area": "Network",
+    "name": "Reject redirect",
+    "body": "try{await fetch('/go',{redirect:'error'})}catch(e){return e.name==='TypeError'}"
+  },
+  {
+    "area": "Network",
+    "name": "Manual redirect",
+    "body": "const r=await fetch('/go',{redirect:'manual'});return r.type==='opaqueredirect'&&r.status===0"
+  },
+  {
+    "area": "Network",
+    "name": "Preserve POST on 307",
+    "body": "return await(await fetch('/keep',{method:'POST',body:'roundtrip'})).text()==='roundtrip'"
+  },
+  {
+    "area": "Network",
+    "name": "Session cookie and credentials omit",
+    "body": "const r=await fetch('/set-cookie');let a=await (await fetch('/cookie')).text();let without=await(await fetch('/cookie',{credentials:'omit'})).text();return !r.headers.has('set-cookie')&&a==='yes'&&without==='no'"
+  },
+  {
+    "area": "Network",
+    "name": "HTTP response properties",
+    "body": "const r=await fetch('/missing');return r.type==='basic'&&r.status===404&&!r.ok&&await r.text()==='missing'"
+  },
+  {
+    "area": "Network",
+    "name": "XHR JSON",
+    "body": "return await new Promise(resolve=>{const x=new XMLHttpRequest();x.open('GET','/server-only.json');x.responseType='json';x.onload=()=>resolve(x.status===200&&x.response.n===42&&x.readyState===4);x.onerror=()=>resolve(false);x.send()})"
+  },
+  {
+    "area": "Network",
+    "name": "XHR POST and headers",
+    "body": "return await new Promise(resolve=>{const x=new XMLHttpRequest();x.open('POST','/echo');x.onload=()=>resolve(x.responseText==='test'&&x.getResponseHeader('content-type').includes('text/plain'));x.onerror=()=>resolve(false);x.send('test')})"
+  },
+  {
+    "area": "Network",
+    "name": "XHR abort before dispatch",
+    "body": "let n=0;const x=new XMLHttpRequest();x.onabort=()=>n++;x.open('GET','/missing');x.send();x.abort();return n===1&&x.readyState===0"
+  },
+  {
+    "area": "Network",
+    "name": "XHR binary",
+    "body": "return await new Promise(resolve=>{const x=new XMLHttpRequest();x.open('GET','/binary');x.responseType='arraybuffer';x.onload=()=>resolve(new Uint8Array(x.response).join()==='0,255,128,7');x.send()})"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Secure registration context",
+    "body": "return isSecureContext&&navigator.serviceWorker instanceof ServiceWorkerContainer&&caches instanceof CacheStorage"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Cache write and match",
+    "body": "const c=await caches.open('m1');await c.put('/one',new Response('one'));return (await(await c.match('/one')).text())==='one'&&await(await caches.match('/one')).text()==='one'"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Cache addAll",
+    "body": "const c=await caches.open('m2');await c.addAll(['/server-only.json','/binary']);return (await c.keys()).length===2&&(await(await c.match('/server-only.json')).json()).n===42"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Cache delete",
+    "body": "const c=await caches.open('m3');await c.put('/test',new Response('x'));return await c.delete('/test')&&!(await c.match('/test'))&&await caches.delete('m3')&&!await caches.has('m3')"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Atomic cache fill",
+    "body": "const c=await caches.open('m4');try{await c.addAll(['/binary','/missing'])}catch{}return (await c.keys()).length===0"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Scope restriction",
+    "body": "try{await navigator.serviceWorker.register('/nested/worker.js',{scope:'/'})}catch(e){return e.name==='SecurityError'}"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Script MIME rejection",
+    "body": "try{await navigator.serviceWorker.register('/server-only.json')}catch(e){return e.name==='SecurityError'||e.name==='TypeError'}"
+  },
+  {
+    "area": "Network",
+    "name": "Read bytes and release lock",
+    "body": "const r=await fetch('/binary');const x=r.body.getReader();const first=await x.read();const end=await x.read();x.releaseLock();return r.bodyUsed&&!r.body.locked&&first.value.join()==='0,255,128,7'&&end.done"
+  },
+  {
+    "area": "Network",
+    "name": "Locked stream rejects clone",
+    "body": "const r=new Response('hi');r.body.getReader();try{r.clone()}catch(e){return e.name==='TypeError'&&!r.bodyUsed}"
+  },
+  {
+    "area": "Network",
+    "name": "Response redirect constructor",
+    "body": "const r=Response.redirect('/go',307);return r.status===307&&r.headers.get('location')===new URL('/go',location.href).href&&r.body===null"
+  },
+  {
+    "area": "Network",
+    "name": "Response error constructor",
+    "body": "const r=Response.error();return r.status===0&&r.type==='error'&&!r.ok&&r.body===null"
+  },
+  {
+    "area": "JavaScript",
+    "name": "Async lexical redeclaration",
+    "body": "try{eval('(async()=>{const b=1;let b=2;})')}catch(e){return e.name==='SyntaxError'}"
+  },
+  {
+    "area": "Cache and worker",
+    "name": "Service worker intercept",
+    "body": "const sc=navigator.serviceWorker;const reg=await sc.register('/worker.js');await sc.ready;if(!sc.controller)await new Promise(r=>sc.addEventListener('controllerchange',r,{once:true}));const cached=await(await fetch('/menu')).json();const live=await(await fetch('/status')).text();const direct=await(await fetch('/server-only.json')).json();const ok=reg.active.state==='activated'&&cached.item==='Tea'&&live==='worker is active'&&direct.n===42;await reg.unregister();return ok"
+  }
+]

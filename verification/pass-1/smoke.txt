@@ -1,0 +1,16 @@
+Waypoint Runtime 0.3.0
+PASS DOM, click, observer, promises, timers, frame, fetch and JSON
+PASS renderer sandbox linux-seccomp
+Waypoint  |  100 ms  |  0 tasks run  |  0 pending
+[log] Completed 1
+[log] Completed 2
+[log] Completed 3
+Waypoint · Complete  |  100 ms  |  2 tasks run  |  0 pending
+[log] ₹42.00
+Resource test  |  100 ms  |  1 tasks run  |  0 pending
+[log] city=New+Delhi&express=yes&action=search rgb(24, 112, 75)
+Form test  |  100 ms  |  0 tasks run  |  0 pending
+{"network":false,"report":{"clock_ms":100,"console":[{"level":"log","text":"Registration complete"},{"level":"log","text":"Tea counter Tea ₹20"}],"dropped_messages":0,"errors":[],"remaining":0,"tasks":1},"sandbox":"linux-seccomp","title":"Tea ₹20","value":null}
+    Finished `dev` profile [unoptimized] target(s) in 0.28s
+     Running `target/debug/examples/embed`
+<html><head></head><body><main><button>Load</button><output>42</output></main></body></html>
