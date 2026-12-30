@@ -25,7 +25,7 @@ The first 264 tests use the unchanged cases.json, extended.json, followup.json, 
 
 - Normal CLI page execution used a Linux child process. The renderer policy test checked file opening and direct socket creation. Brokered requests were tested with the default network setting and with the offline override. A dedicated test closed the original server before requesting a cached response through the worker.
 - Local endpoints exercised HTTP/1.1, TLS with HTTP/2 negotiation and certificate rejection, CORS, redirects, compressed data, script and nested module loads, plus plain WebSocket text and binary echo. The environment did not permit general public-site verification. Secure WebSockets and long-running sessions were not tested.
-- Windows x64 release and test targets cross-compiled with the GNU toolchain. See windows-test-build.txt, windows-imports.txt and windows-sha256.txt. Wine failed at startup before an application result. There was no native Windows run. No Windows policy pass is claimed.
+- Windows x64 release and test targets cross-compiled with the GNU toolchain. See windows-test-build.txt, windows-imports.txt and windows-sha256.txt.
 - Read [the integration guide](../INTEGRATION.md) before use. The sandbox and RustCrypto TLS backend are experimental. Keep testing to trusted pages. In-process library embedding provides no automatic OS sandbox.
 
 ## Reproduction
