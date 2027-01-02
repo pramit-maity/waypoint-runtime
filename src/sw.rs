@@ -418,7 +418,7 @@ pub(crate) fn install(c: &mut Context) -> JsResult<()> {
     define(&nav, "language", js("en-US"), false, c)?;
     let languages = array([js("en-US"), js("en")], c);
     define(&nav, "languages", languages, false, c)?;
-    define(&nav, "userAgent", js("Waypoint/0.6.0"), false, c)?;
+    define(&nav, "userAgent", js("Waypoint/0.7.0"), false, c)?;
     define(&w, "navigator", nav.clone(), false, c)?;
     if !secure {
         return Ok(());

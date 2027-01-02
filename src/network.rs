@@ -417,7 +417,7 @@ impl Network {
                     .timeout(Duration::from_secs(10))
                     .connect_timeout(Duration::from_secs(6))
                     .dns_resolver(Arc::new(PublicResolver))
-                    .user_agent("Waypoint/0.6.0")
+                    .user_agent("Waypoint/0.7.0")
                     .build()
                     .map_err(|e| e.to_string())
             })

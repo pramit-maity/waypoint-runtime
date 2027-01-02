@@ -10,7 +10,7 @@ use std::{
 };
 use waypoint_js::{Engine, Limits, MAX_SOURCE, Report, check, read_source};
 
-const HELP: &str = r#"Waypoint JS 0.6.0  |  Browser component 10
+const HELP: &str = r#"Waypoint JS 0.7.0  |  Browser component 10
 waypoint-js                          Interactive console or piped UTF-8 source
 waypoint-js --eval "6 * 7"           Evaluate an expression or script
 waypoint-js program.js               Run a local classic script
@@ -85,7 +85,7 @@ fn timed<T>(ms: u64, json: bool, f: impl FnOnce() -> T) -> Result<T, String> {
 }
 fn console(ms: u64) -> Result<bool, String> {
     let mut engine = Engine::new()?;
-    println!("Waypoint JS 0.6.0    |    Rust + Boa    |    :help for commands");
+    println!("Waypoint JS 0.7.0    |    Rust + Boa    |    :help for commands");
     println!("Try [1, 2, 3].map(n => n * n)   or   Promise.resolve(42)");
     let mut input = io::stdin().lock();
     loop {

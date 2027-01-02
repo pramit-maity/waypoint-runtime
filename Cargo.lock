@@ -3547,7 +3547,7 @@ dependencies = [
 
 [[package]]
 name = "waypoint-js"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "base64 0.22.1",
  "boa_engine",
@@ -3559,7 +3559,7 @@ dependencies = [
 
 [[package]]
 name = "waypoint-runtime"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "base64 0.22.1",
  "boa_engine",

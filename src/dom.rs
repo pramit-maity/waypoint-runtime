@@ -21,6 +21,9 @@ pub(crate) fn wrap(id: NodeId, c: &Context) -> JsObject {
         match n.qual_name_ref().as_deref().map(|name| &*name.ns) {
             Some("http://www.w3.org/2000/svg") => "SVGElement",
             Some("http://www.w3.org/1999/xhtml") if n.has_name("slot") => "HTMLSlotElement",
+            Some("http://www.w3.org/1999/xhtml") if n.has_name("video") => "HTMLVideoElement",
+            Some("http://www.w3.org/1999/xhtml") if n.has_name("audio") => "HTMLAudioElement",
+            Some("http://www.w3.org/1999/xhtml") if n.has_name("source") => "HTMLSourceElement",
             Some("http://www.w3.org/1999/xhtml") => forms::interface(n),
             _ => "Element",
         }
@@ -64,6 +67,7 @@ fn tag(n: NodeRef<'_>) -> String {
 fn reflect(name: &str) -> &str {
     match name {
         "className" => "class",
+        "defaultMuted" => "muted",
         "htmlFor" => "for",
         _ => name,
     }
@@ -148,8 +152,10 @@ fn get(k: &'static str, t: &JsValue, _: &[JsValue], c: &mut Context) -> Ret {
         "outerHTML" => js(n.html()),
         "classList" | "style" | "dataset" => return attributes::facade(n.id, k, c),
         "disabled" | "hidden" | "required" | "multiple" | "readOnly" | "noValidate"
-        | "formNoValidate" => n.has_attr(&k.to_ascii_lowercase()).into(),
-        "href" | "src" => js(n
+        | "formNoValidate" | "controls" | "autoplay" | "playsInline" | "loop" | "defaultMuted" => {
+            n.has_attr(&reflect(k).to_ascii_lowercase()).into()
+        }
+        "href" | "src" | "poster" => js(n
             .attr(k)
             .map(|v| {
                 p.base_uri()
@@ -296,8 +302,13 @@ fn set(k: &str, t: &JsValue, a: &[JsValue], c: &mut Context) -> Ret {
             | "readOnly"
             | "noValidate"
             | "formNoValidate"
+            | "controls"
+            | "autoplay"
+            | "playsInline"
+            | "loop"
+            | "defaultMuted"
     ) {
-        attr(n, k, v.to_boolean().then_some(""), c)?;
+        attr(n, reflect(k), v.to_boolean().then_some(""), c)?;
         return void();
     }
     let s = if v.is_null() && matches!(k, "textContent" | "nodeValue" | "innerHTML") {
@@ -883,6 +894,74 @@ fn attribute(k: &str, t: &JsValue, a: &[JsValue], c: &mut Context) -> Ret {
     }
     void()
 }
+// A page may declare sources. Playback is owned by the host and requires
+// a user action in browser chrome. A script cannot start background audio.
+fn media_op(k: &str, t: &JsValue, a: &[JsValue], c: &mut Context) -> Ret {
+    let p = page(c);
+    let n = p.node(id(t)?);
+    if !n.has_name("audio") && !n.has_name("video") {
+        return Err(typ("Expected media element"));
+    }
+    match k {
+        "canPlayType" => {
+            required(a, 1)?;
+            let mime = arg(a, 0, c)?.to_ascii_lowercase();
+            let mut parts = mime.split(';');
+            let kind = parts.next().unwrap_or("").trim();
+            let supported = matches!(
+                kind,
+                "audio/mp4"
+                    | "video/mp4"
+                    | "audio/mpeg"
+                    | "audio/wav"
+                    | "audio/x-wav"
+                    | "audio/flac"
+                    | "audio/ogg"
+                    | "audio/aac"
+            );
+            if !supported {
+                return Ok(js(""));
+            }
+            let mut found = false;
+            for param in parts {
+                let Some((key, value)) = param.split_once('=') else {
+                    continue;
+                };
+                if key.trim() != "codecs" {
+                    continue;
+                }
+                for codec in value.trim().trim_matches('"').split(',').map(str::trim) {
+                    let good = match kind {
+                        "video/mp4" => {
+                            codec.starts_with("avc1.") || codec == "avc1" || codec == "mp4a.40.2"
+                        }
+                        "audio/mp4" | "audio/aac" => codec == "mp4a.40.2",
+                        "audio/ogg" => codec == "vorbis",
+                        "audio/mpeg" => codec == "mp3",
+                        "audio/flac" => codec == "flac",
+                        "audio/wav" | "audio/x-wav" => codec == "1",
+                        _ => false,
+                    };
+                    if !good {
+                        return Ok(js(""));
+                    }
+                    found = true;
+                }
+            }
+            Ok(js(if found && kind != "video/mp4" {
+                "probably"
+            } else {
+                "maybe"
+            }))
+        }
+        "play" => {
+            let denied = err("NotAllowedError", "Use Play in Waypoint's media bar", c);
+            Ok(JsPromise::reject(denied, c)?.into())
+        }
+        "pause" => void(),
+        _ => Err(typ("Unknown media operation")),
+    }
+}
 pub(crate) fn install(c: &mut Context) -> JsResult<()> {
     let node = class("Node", Some("EventTarget"), None, c)?;
     let doc = class("Document", Some("Node"), None, c)?;
@@ -892,6 +971,25 @@ pub(crate) fn install(c: &mut Context) -> JsResult<()> {
     let svg = class("SVGElement", Some("Element"), None, c)?;
     access(&svg, &["style", "dataset"], get, None, c)?;
     forms::install(c)?;
+    let media = class("HTMLMediaElement", Some("HTMLElement"), None, c)?;
+    let video = class("HTMLVideoElement", Some("HTMLMediaElement"), None, c)?;
+    class("HTMLAudioElement", Some("HTMLMediaElement"), None, c)?;
+    let source = class("HTMLSourceElement", Some("HTMLElement"), None, c)?;
+    access(&source, &["type", "media"], get, Some(set), c)?;
+    access(
+        &media,
+        &["preload", "controls", "autoplay", "loop", "defaultMuted"],
+        get,
+        Some(set),
+        c,
+    )?;
+    access(&video, &["playsInline", "poster"], get, Some(set), c)?;
+    methods(
+        &media,
+        &[("canPlayType", 1), ("play", 0), ("pause", 0)],
+        media_op,
+        c,
+    )?;
     let frag = class("DocumentFragment", Some("Node"), None, c)?;
     for name in ["Text", "Comment"] {
         let proto = class(name, Some("Node"), None, c)?;

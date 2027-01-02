@@ -395,3 +395,55 @@ fn reject_deep_and_overlarge_markup_before_replacement() {
         )
     })
 }
+
+#[test]
+fn media_element_types_and_codec_selection() {
+    run(|r| {
+        assert_eq!(
+            value(
+                r,
+                r#"let clip=document.createElement("video"); let track=document.createElement("audio"); [clip instanceof HTMLVideoElement,clip instanceof HTMLMediaElement,track instanceof HTMLAudioElement,track instanceof HTMLElement].join(",")"#
+            ),
+            "true,true,true,true"
+        );
+        assert_eq!(
+            value(
+                r,
+                r#"clip.canPlayType('video/mp4; codecs="avc1.42E01E, mp4a.40.2"')"#
+            ),
+            "maybe"
+        );
+        assert_eq!(
+            value(r, r#"clip.canPlayType('video/mp4; codecs="hvc1"')"#),
+            ""
+        );
+        assert_eq!(
+            value(r, r#"track.canPlayType('audio/ogg; codecs="vorbis"')"#),
+            "probably"
+        );
+        assert_eq!(
+            value(r, r#"track.canPlayType('audio/ogg; codecs="opus"')"#),
+            ""
+        );
+    })
+}
+#[test]
+fn media_properties_reach_snapshot() {
+    run(|r| {
+        assert_eq!(
+            value(
+                r,
+                r#"let v=document.createElement("video");v.controls=true;v.loop=true;v.loop=false;v.defaultMuted=true;v.playsInline=true;v.poster="poster.jpg";document.body.appendChild(v); [v.hasAttribute("controls"),v.hasAttribute("loop"),v.hasAttribute("muted"),v.hasAttribute("playsinline"),v.poster.endsWith("/poster.jpg")].join(",")"#
+            ),
+            "true,false,true,true,true"
+        );
+        assert_eq!(
+            value(
+                r,
+                r#"let denied=""; v.play().catch(e=>denied=e.name); "handled""#
+            ),
+            "handled"
+        );
+        assert_eq!(value(r, "denied"), "NotAllowedError");
+    })
+}
