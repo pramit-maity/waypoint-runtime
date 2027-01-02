@@ -1,0 +1,10 @@
+    Finished `release` profile [optimized] target(s) in 0.05s
+PASS scripts, promises, microtasks, modules, host calls, errors, isolation, weak symbols, disposal and Intl
+    Finished `release` profile [optimized] target(s) in 0.05s
+     Running `target/release/examples/embed`
+Host received 42
+Basket total 42
+Loaded from file:///browser-js/examples/modules/main.mjs
+Squares 1, 4, 9, 16
+Microtask finished
+Total 30

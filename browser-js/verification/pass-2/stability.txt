@@ -1,0 +1,6 @@
+Waypoint JS 0.2.0 (Boa 0.22.0)
+ভারত ₹1,23,456.50
+Created yesterday
+Elapsed 0:02:37
+Cleaned up true
+PASS 10000 cleanups, 1000 handled exceptions, 100 promise resumptions, sum 49995000

@@ -1,0 +1,4 @@
+Formatting passed
+    Blocking waiting for file lock on build directory
+    Checking waypoint-js v0.2.0 (/browser-js)
+    Finished `dev` profile [unoptimized] target(s) in 17.54s

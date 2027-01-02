@@ -16,7 +16,7 @@ use std::{
 };
 use url::Url;
 use waypoint_runtime::{Resource, Runtime, network::Network};
-const HELP: &str = r##"Waypoint Runtime 0.5.0 | Component 11
+const HELP: &str = r##"Waypoint Runtime 0.6.0 | Component 11
 
 waypoint-runtime --open https://example.org/  Download a page and run its scripts
 waypoint-runtime --sandbox-test            Verify renderer policy setup
@@ -251,6 +251,8 @@ fn cli() -> Result<bool, String> {
             html,
             resources: supplied,
             network,
+            policies: vec![],
+            visible: String::new(),
             run: run && !no_scripts,
             code,
             clicks,

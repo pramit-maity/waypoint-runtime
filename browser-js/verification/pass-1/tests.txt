@@ -1,0 +1,182 @@
+cargo test --locked --offline  -- --test-threads=1
+    Finished `test` profile [unoptimized] target(s) in 0.37s
+     Running unittests src/lib.rs (target/debug/build/waypoint-js/fa04e777a605eda4/out/waypoint_js-fa04e777a605eda4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/waypoint-js/d2a3c1d79390b5ad/out/waypoint_js-d2a3c1d79390b5ad)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs (target/debug/build/waypoint-js/6664157adaa0ebd1/out/cli-6664157adaa0ebd1)
+
+running 12 tests
+test eval_and_messages ... ok
+test eval_operand_is_not_an_option ... ok
+test local_module_boundaries ... ok
+test missing_file ... ok
+test module_graph_with_json ... ok
+test offline_self_test ... ok
+test rejection_visible_to_caller ... ok
+test rejects_invalid_arguments ... ok
+test sample_classic ... ok
+test syntax_only ... ok
+test timeout_exits_worker_process ... ok
+test unicode_pipe ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+     Running tests/modern.rs (target/debug/build/waypoint-js/b0ffb4393b46f44b/out/modern-b0ffb4393b46f44b)
+
+running 72 tests
+test accounting ... ok
+test bad_currency ... ok
+test bad_duration_empty ... ok
+test bad_duration_fraction ... ok
+test bad_duration_sign ... ok
+test bad_relative ... ok
+test bad_unit ... ok
+test bengali_names ... ok
+test calendar_names ... ok
+test currency_name ... ok
+test currency_parts ... ok
+test dialect_name ... ok
+test dispose_async ... ok
+test dispose_async_adopt ... ok
+test dispose_async_failures ... ok
+test dispose_async_fallback ... ok
+test dispose_async_for ... ok
+test dispose_async_move ... ok
+test dispose_async_preference ... ok
+test dispose_async_throw ... ok
+test dispose_break_continue ... ok
+test dispose_c_style_loop ... ok
+test dispose_cached_receiver ... ok
+test dispose_early_throw ... ok
+test dispose_function_return ... ok
+test dispose_generator ... ok
+test dispose_immutable ... ok
+test dispose_invalid_loop ... ok
+test dispose_iteration ... ok
+test dispose_lifo ... ok
+test dispose_no_method ... ok
+test dispose_nullish ... ok
+test dispose_partial ... ok
+test dispose_suppressed ... ok
+test distinct_symbols ... ok
+test duration_digital ... ok
+test duration_fraction ... ok
+test duration_long ... ok
+test duration_parts ... ok
+test gc_keeps_live_symbol_keys ... ok
+test global_symbol_lookup ... ok
+test global_symbol_map ... ok
+test global_symbol_ref ... ok
+test global_symbol_set ... ok
+test inr ... ok
+test invalid_name ... ok
+test invalid_receiver ... ok
+test locale_reference_cases ... ok
+test map_delete ... ok
+test module_resources ... ok
+test name_fallback ... ok
+test ordinary_object_keys ... ok
+test original_language_cases ... ok
+test ref_symbol ... ok
+test registry_identical ... ok
+test registry_registered ... ok
+test registry_symbols ... ok
+test relative_auto ... ok
+test relative_numeric_negative_zero ... ok
+test relative_parts ... ok
+test repeat_after_exceptions ... ok
+test repeat_fresh_realms ... ok
+test script_names ... ok
+test service_tags ... ok
+test supported_locales ... ok
+test suppressed_constructor ... ok
+test suppressed_throw ... ok
+test symbol_callback ... ok
+test three_decimals ... ok
+test weak_numbers ... ok
+test well_known_keys ... ok
+test zero_decimal ... ok
+
+test result: ok. 72 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.09s
+
+     Running tests/runtime.rs (target/debug/build/waypoint-js/036128c5bfd1c5f1/out/runtime-036128c5bfd1c5f1)
+
+running 60 tests
+test async_array ... ok
+test async_failure ... ok
+test async_generator ... ok
+test bad_alphabet ... ok
+test bad_base64 ... ok
+test bad_hex ... ok
+test bad_microtask ... ok
+test budgets ... ok
+test builtin_check ... ok
+test cached_module ... ok
+test catch_late ... ok
+test console_bound ... ok
+test cycle ... ok
+test dispose_errors ... ok
+test dispose_move ... ok
+test dispose_order ... ok
+test dispose_reentrant ... ok
+test dynamic_import_base ... ok
+test errors_preserve_jobs ... ok
+test hex_and_base64 ... ok
+test host_data_is_not_code ... ok
+test independent_host ... ok
+test indian_groups ... ok
+test inputs ... ok
+test json_module ... ok
+test loose_bits ... ok
+test math ... ok
+test module_failures ... ok
+test module_meta ... ok
+test no_gc_loss ... ok
+test oversized_buffer ... ok
+test parse_only ... ok
+test partial_base64 ... ok
+test pending_is_visible ... ok
+test promise_any ... ok
+test promise_failure ... ok
+test promise_queue_order ... ok
+test promise_resolve ... ok
+test reuse_closed ... ok
+test runtime ... ok
+test set_first_error ... ok
+test set_from_hex ... ok
+test set_partial ... ok
+test state_and_disposal ... ok
+test strict ... ok
+test strict_bits ... ok
+test subarray_view ... ok
+test syntax ... ok
+test syntax_does_not_break_next_script ... ok
+test temporal_zone ... ok
+test transferred_view ... ok
+test typed_array_only ... ok
+test unicode ... ok
+test url_alphabet ... ok
+test zip_closes ... ok
+test zip_empty ... ok
+test zip_lazy ... ok
+test zip_longest ... ok
+test zip_shortest ... ok
+test zip_unequal ... ok
+
+test result: ok. 60 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+
+   Doc-tests waypoint_js
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

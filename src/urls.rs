@@ -105,6 +105,44 @@ fn get(name: &str, t: &JsValue, _: &[JsValue], _: &mut Context) -> Ret {
         _ => js(u.as_str()),
     })
 }
+// Only the browser may act on this request. Workers never load a top-level page.
+pub(crate) fn request(k: &str, _: &JsValue, a: &[JsValue], c: &mut Context) -> Ret {
+    let p = page(c);
+    let mut u = p.base.clone();
+    match k {
+        "reload" => {}
+        "hash" => q::set_hash(&mut u, &arg(a, 0, c)?),
+        "search" => q::set_search(&mut u, &arg(a, 0, c)?),
+        "pathname" => q::set_pathname(&mut u, &arg(a, 0, c)?),
+        "assign" | "replace" | "href" | "location" => {
+            required(a, 1)?;
+            u = p
+                .base_uri()
+                .join(&arg(a, 0, c)?)
+                .map_err(|_| typ("Invalid navigation URL"))?;
+        }
+        _ => return Err(typ("Unsupported location property")),
+    }
+    if u.origin() != p.base.origin()
+        || !u.username().is_empty()
+        || u.password().is_some()
+        || u.as_str().len() > 8192
+    {
+        return Err(typ("Only same-origin navigation is supported"));
+    }
+    *p.navigation.borrow_mut() = Some(u.into());
+    void()
+}
+fn current_location(_: &str, _: &JsValue, _: &[JsValue], c: &mut Context) -> Ret {
+    let p = page(c);
+    let key = (p.root(), "Location");
+    if let Some(o) = p.facades.borrow().get(&key) {
+        return Ok(o.clone().into());
+    }
+    let value = address(p.base.clone(), true, c);
+    p.facades.borrow_mut().insert(key, obj(&value)?);
+    Ok(value)
+}
 fn set(k: &str, t: &JsValue, a: &[JsValue], c: &mut Context) -> Ret {
     let s = arg(a, 0, c)?;
     let obj = obj(t)?;
@@ -112,7 +150,7 @@ fn set(k: &str, t: &JsValue, a: &[JsValue], c: &mut Context) -> Ret {
         .downcast_ref::<Address>()
         .ok_or_else(|| typ("Invalid URL"))?;
     if value.location {
-        return Err(typ("Navigation belongs to the host"));
+        return request(k, t, a, c);
     }
     let mut u = value.value.borrow_mut();
     match k {
@@ -356,11 +394,17 @@ pub(crate) fn install(c: &mut Context) -> JsResult<()> {
                 "href", "protocol", "host", "hostname", "port", "pathname", "search", "hash",
             ],
             get,
-            if write { Some(set) } else { None },
+            if write { Some(set) } else { Some(request) },
             c,
         )?;
         methods(base, &[("toString", 0)], get, c)?;
     }
+    methods(
+        &loc,
+        &[("assign", 1), ("replace", 1), ("reload", 0)],
+        request,
+        c,
+    )?;
     access(&url, &["username", "password"], get, Some(set), c)?;
     access(&url, &["searchParams"], get, None, c)?;
     methods(&url, &[("toJSON", 0)], get, c)?;
@@ -414,6 +458,6 @@ pub(crate) fn install(c: &mut Context) -> JsResult<()> {
         c,
     )?;
     let p = page(c);
-    define(&w, "location", address(p.base.clone(), true, c), false, c)?;
+    access(&w, &["location"], current_location, Some(request), c)?;
     define(&w, "origin", js(q::origin(&p.base)), false, c)
 }

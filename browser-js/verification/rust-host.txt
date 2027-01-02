@@ -1,0 +1,18 @@
+     Locking 204 packages to highest Rust 1.100.1 compatible versions
+      Adding icu_casemap v2.3.0 (available: v2.4.0)
+      Adding icu_collections v2.3.0 (available: v2.4.0)
+      Adding icu_locale_fallback v2.3.0 (available: v2.4.0)
+      Adding icu_locale_fallback_data v2.3.0 (available: v2.4.0)
+      Adding icu_normalizer v2.3.0 (available: v2.4.0)
+      Adding icu_normalizer_data v2.3.0 (available: v2.4.0)
+      Adding icu_properties v2.3.0 (available: v2.4.0)
+      Adding icu_properties_data v2.3.0 (available: v2.4.0)
+      Adding icu_segmenter v2.3.0 (available: v2.4.0)
+   Compiling boa_ast v0.22.0 (/browser-js/vendor/boa_ast)
+   Compiling boa_parser v0.22.0 (/browser-js/vendor/boa_parser)
+   Compiling boa_engine v0.22.0 (/browser-js/vendor/boa_engine)
+   Compiling waypoint-js v0.2.0 (/browser-js)
+   Compiling separate-host-check v0.1.0 (/project/host)
+    Finished `dev` profile [unoptimized] target(s) in 18.57s
+     Running `target/debug/separate-host-check`
+Host received 42

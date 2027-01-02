@@ -1,0 +1,1412 @@
+[
+  [
+    "ar",
+    "amount",
+    "new Intl.NumberFormat(\"ar\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "‏‎-12,345.67 US$"
+  ],
+  [
+    "ar",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ar\").format(-2,\"days\")",
+    "قبل يومين"
+  ],
+  [
+    "ar",
+    "region",
+    "new Intl.DisplayNames([\"ar\"],{type:\"region\"}).of(\"IN\")",
+    "الهند"
+  ],
+  [
+    "ar",
+    "duration",
+    "new Intl.DurationFormat(\"ar\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "ساعتان و4 دقائق"
+  ],
+  [
+    "ar",
+    "digital",
+    "new Intl.DurationFormat(\"ar\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "bn",
+    "amount",
+    "new Intl.NumberFormat(\"bn\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-১২,৩৪৫.৬৭ US$"
+  ],
+  [
+    "bn",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"bn\").format(-2,\"days\")",
+    "২ দিন আগে"
+  ],
+  [
+    "bn",
+    "region",
+    "new Intl.DisplayNames([\"bn\"],{type:\"region\"}).of(\"IN\")",
+    "ভারত"
+  ],
+  [
+    "bn",
+    "duration",
+    "new Intl.DurationFormat(\"bn\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "২ ঘণ্টা, ৪ মিনিট"
+  ],
+  [
+    "bn",
+    "digital",
+    "new Intl.DurationFormat(\"bn\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "১২:০৩:০৪.২৫"
+  ],
+  [
+    "cs",
+    "amount",
+    "new Intl.NumberFormat(\"cs\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 US$"
+  ],
+  [
+    "cs",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"cs\").format(-2,\"days\")",
+    "před 2 dny"
+  ],
+  [
+    "cs",
+    "region",
+    "new Intl.DisplayNames([\"cs\"],{type:\"region\"}).of(\"IN\")",
+    "Indie"
+  ],
+  [
+    "cs",
+    "duration",
+    "new Intl.DurationFormat(\"cs\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 hodiny a 4 minuty"
+  ],
+  [
+    "cs",
+    "digital",
+    "new Intl.DurationFormat(\"cs\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "da",
+    "amount",
+    "new Intl.NumberFormat(\"da\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12.345,67 US$"
+  ],
+  [
+    "da",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"da\").format(-2,\"days\")",
+    "for 2 dage siden"
+  ],
+  [
+    "da",
+    "region",
+    "new Intl.DisplayNames([\"da\"],{type:\"region\"}).of(\"IN\")",
+    "Indien"
+  ],
+  [
+    "da",
+    "duration",
+    "new Intl.DurationFormat(\"da\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 timer og 4 minutter"
+  ],
+  [
+    "da",
+    "digital",
+    "new Intl.DurationFormat(\"da\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12.03.04,25"
+  ],
+  [
+    "de",
+    "amount",
+    "new Intl.NumberFormat(\"de\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12.345,67 $"
+  ],
+  [
+    "de",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"de\").format(-2,\"days\")",
+    "vor 2 Tagen"
+  ],
+  [
+    "de",
+    "region",
+    "new Intl.DisplayNames([\"de\"],{type:\"region\"}).of(\"IN\")",
+    "Indien"
+  ],
+  [
+    "de",
+    "duration",
+    "new Intl.DurationFormat(\"de\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 Stunden, 4 Minuten"
+  ],
+  [
+    "de",
+    "digital",
+    "new Intl.DurationFormat(\"de\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "el",
+    "amount",
+    "new Intl.NumberFormat(\"el\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12.345,67 $"
+  ],
+  [
+    "el",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"el\").format(-2,\"days\")",
+    "πριν από 2 ημέρες"
+  ],
+  [
+    "el",
+    "region",
+    "new Intl.DisplayNames([\"el\"],{type:\"region\"}).of(\"IN\")",
+    "Ινδία"
+  ],
+  [
+    "el",
+    "duration",
+    "new Intl.DurationFormat(\"el\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 ώρες, 4 λεπτά"
+  ],
+  [
+    "el",
+    "digital",
+    "new Intl.DurationFormat(\"el\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "en",
+    "amount",
+    "new Intl.NumberFormat(\"en\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "en",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"en\").format(-2,\"days\")",
+    "2 days ago"
+  ],
+  [
+    "en",
+    "region",
+    "new Intl.DisplayNames([\"en\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "en",
+    "duration",
+    "new Intl.DurationFormat(\"en\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 hours, 4 minutes"
+  ],
+  [
+    "en",
+    "digital",
+    "new Intl.DurationFormat(\"en\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "en-AU",
+    "amount",
+    "new Intl.NumberFormat(\"en-AU\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-USD 12,345.67"
+  ],
+  [
+    "en-AU",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"en-AU\").format(-2,\"days\")",
+    "2 days ago"
+  ],
+  [
+    "en-AU",
+    "region",
+    "new Intl.DisplayNames([\"en-AU\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "en-AU",
+    "duration",
+    "new Intl.DurationFormat(\"en-AU\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 hours, 4 minutes"
+  ],
+  [
+    "en-AU",
+    "digital",
+    "new Intl.DurationFormat(\"en-AU\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "en-CA",
+    "amount",
+    "new Intl.NumberFormat(\"en-CA\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "en-CA",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"en-CA\").format(-2,\"days\")",
+    "2 days ago"
+  ],
+  [
+    "en-CA",
+    "region",
+    "new Intl.DisplayNames([\"en-CA\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "en-CA",
+    "duration",
+    "new Intl.DurationFormat(\"en-CA\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 hours, 4 minutes"
+  ],
+  [
+    "en-CA",
+    "digital",
+    "new Intl.DurationFormat(\"en-CA\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "en-GB",
+    "amount",
+    "new Intl.NumberFormat(\"en-GB\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "en-GB",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"en-GB\").format(-2,\"days\")",
+    "2 days ago"
+  ],
+  [
+    "en-GB",
+    "region",
+    "new Intl.DisplayNames([\"en-GB\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "en-GB",
+    "duration",
+    "new Intl.DurationFormat(\"en-GB\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 hours, 4 minutes"
+  ],
+  [
+    "en-GB",
+    "digital",
+    "new Intl.DurationFormat(\"en-GB\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "en-IN",
+    "amount",
+    "new Intl.NumberFormat(\"en-IN\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "en-IN",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"en-IN\").format(-2,\"days\")",
+    "2 days ago"
+  ],
+  [
+    "en-IN",
+    "region",
+    "new Intl.DisplayNames([\"en-IN\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "en-IN",
+    "duration",
+    "new Intl.DurationFormat(\"en-IN\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 hours, 4 minutes"
+  ],
+  [
+    "en-IN",
+    "digital",
+    "new Intl.DurationFormat(\"en-IN\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "es",
+    "amount",
+    "new Intl.NumberFormat(\"es\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12.345,67 US$"
+  ],
+  [
+    "es",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"es\").format(-2,\"days\")",
+    "hace 2 días"
+  ],
+  [
+    "es",
+    "region",
+    "new Intl.DisplayNames([\"es\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "es",
+    "duration",
+    "new Intl.DurationFormat(\"es\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 horas y 4 minutos"
+  ],
+  [
+    "es",
+    "digital",
+    "new Intl.DurationFormat(\"es\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "es-MX",
+    "amount",
+    "new Intl.NumberFormat(\"es-MX\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-USD 12,345.67"
+  ],
+  [
+    "es-MX",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"es-MX\").format(-2,\"days\")",
+    "hace 2 días"
+  ],
+  [
+    "es-MX",
+    "region",
+    "new Intl.DisplayNames([\"es-MX\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "es-MX",
+    "duration",
+    "new Intl.DurationFormat(\"es-MX\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 horas y 4 minutos"
+  ],
+  [
+    "es-MX",
+    "digital",
+    "new Intl.DurationFormat(\"es-MX\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "fa",
+    "amount",
+    "new Intl.NumberFormat(\"fa\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "‎−‎$۱۲٬۳۴۵٫۶۷"
+  ],
+  [
+    "fa",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"fa\").format(-2,\"days\")",
+    "۲ روز پیش"
+  ],
+  [
+    "fa",
+    "region",
+    "new Intl.DisplayNames([\"fa\"],{type:\"region\"}).of(\"IN\")",
+    "هند"
+  ],
+  [
+    "fa",
+    "duration",
+    "new Intl.DurationFormat(\"fa\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "۲ ساعت و ۴ دقیقه"
+  ],
+  [
+    "fa",
+    "digital",
+    "new Intl.DurationFormat(\"fa\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "۱۲:۰۳:۰۴٫۲۵"
+  ],
+  [
+    "fi",
+    "amount",
+    "new Intl.NumberFormat(\"fi\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "−12 345,67 $"
+  ],
+  [
+    "fi",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"fi\").format(-2,\"days\")",
+    "2 päivää sitten"
+  ],
+  [
+    "fi",
+    "region",
+    "new Intl.DisplayNames([\"fi\"],{type:\"region\"}).of(\"IN\")",
+    "Intia"
+  ],
+  [
+    "fi",
+    "duration",
+    "new Intl.DurationFormat(\"fi\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 tuntia ja 4 minuuttia"
+  ],
+  [
+    "fi",
+    "digital",
+    "new Intl.DurationFormat(\"fi\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12.03.04,25"
+  ],
+  [
+    "fil",
+    "amount",
+    "new Intl.NumberFormat(\"fil\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "fil",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"fil\").format(-2,\"days\")",
+    "2 araw ang nakalipas"
+  ],
+  [
+    "fil",
+    "region",
+    "new Intl.DisplayNames([\"fil\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "fil",
+    "duration",
+    "new Intl.DurationFormat(\"fil\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 oras, 4 na minuto"
+  ],
+  [
+    "fil",
+    "digital",
+    "new Intl.DurationFormat(\"fil\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "fr",
+    "amount",
+    "new Intl.NumberFormat(\"fr\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 $US"
+  ],
+  [
+    "fr",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"fr\").format(-2,\"days\")",
+    "il y a 2 jours"
+  ],
+  [
+    "fr",
+    "region",
+    "new Intl.DisplayNames([\"fr\"],{type:\"region\"}).of(\"IN\")",
+    "Inde"
+  ],
+  [
+    "fr",
+    "duration",
+    "new Intl.DurationFormat(\"fr\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 heures et 4 minutes"
+  ],
+  [
+    "fr",
+    "digital",
+    "new Intl.DurationFormat(\"fr\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "fr-CA",
+    "amount",
+    "new Intl.NumberFormat(\"fr-CA\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 $ US"
+  ],
+  [
+    "fr-CA",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"fr-CA\").format(-2,\"days\")",
+    "il y a 2 jours"
+  ],
+  [
+    "fr-CA",
+    "region",
+    "new Intl.DisplayNames([\"fr-CA\"],{type:\"region\"}).of(\"IN\")",
+    "Inde"
+  ],
+  [
+    "fr-CA",
+    "duration",
+    "new Intl.DurationFormat(\"fr-CA\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 heures et 4 minutes"
+  ],
+  [
+    "fr-CA",
+    "digital",
+    "new Intl.DurationFormat(\"fr-CA\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "gu",
+    "amount",
+    "new Intl.NumberFormat(\"gu\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "gu",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"gu\").format(-2,\"days\")",
+    "2 દિવસ પહેલાં"
+  ],
+  [
+    "gu",
+    "region",
+    "new Intl.DisplayNames([\"gu\"],{type:\"region\"}).of(\"IN\")",
+    "ભારત"
+  ],
+  [
+    "gu",
+    "duration",
+    "new Intl.DurationFormat(\"gu\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 કલાક અને 4 મિનિટ"
+  ],
+  [
+    "gu",
+    "digital",
+    "new Intl.DurationFormat(\"gu\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "he",
+    "amount",
+    "new Intl.NumberFormat(\"he\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "‏‎-12,345.67 ‏$"
+  ],
+  [
+    "he",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"he\").format(-2,\"days\")",
+    "לפני יומיים (2)"
+  ],
+  [
+    "he",
+    "region",
+    "new Intl.DisplayNames([\"he\"],{type:\"region\"}).of(\"IN\")",
+    "הודו"
+  ],
+  [
+    "he",
+    "duration",
+    "new Intl.DurationFormat(\"he\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "שעתיים, 4 דקות"
+  ],
+  [
+    "he",
+    "digital",
+    "new Intl.DurationFormat(\"he\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "hi",
+    "amount",
+    "new Intl.NumberFormat(\"hi\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "hi",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"hi\").format(-2,\"days\")",
+    "2 दिन पहले"
+  ],
+  [
+    "hi",
+    "region",
+    "new Intl.DisplayNames([\"hi\"],{type:\"region\"}).of(\"IN\")",
+    "भारत"
+  ],
+  [
+    "hi",
+    "duration",
+    "new Intl.DurationFormat(\"hi\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 घंटे और 4 मिनट"
+  ],
+  [
+    "hi",
+    "digital",
+    "new Intl.DurationFormat(\"hi\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "hu",
+    "amount",
+    "new Intl.NumberFormat(\"hu\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 USD"
+  ],
+  [
+    "hu",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"hu\").format(-2,\"days\")",
+    "2 nappal ezelőtt"
+  ],
+  [
+    "hu",
+    "region",
+    "new Intl.DisplayNames([\"hu\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "hu",
+    "duration",
+    "new Intl.DurationFormat(\"hu\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 óra és 4 perc"
+  ],
+  [
+    "hu",
+    "digital",
+    "new Intl.DurationFormat(\"hu\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "id",
+    "amount",
+    "new Intl.NumberFormat(\"id\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12.345,67"
+  ],
+  [
+    "id",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"id\").format(-2,\"days\")",
+    "2 hari yang lalu"
+  ],
+  [
+    "id",
+    "region",
+    "new Intl.DisplayNames([\"id\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "id",
+    "duration",
+    "new Intl.DurationFormat(\"id\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 jam, 4 menit"
+  ],
+  [
+    "id",
+    "digital",
+    "new Intl.DurationFormat(\"id\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12.03.04,25"
+  ],
+  [
+    "it",
+    "amount",
+    "new Intl.NumberFormat(\"it\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12.345,67 USD"
+  ],
+  [
+    "it",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"it\").format(-2,\"days\")",
+    "2 giorni fa"
+  ],
+  [
+    "it",
+    "region",
+    "new Intl.DisplayNames([\"it\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "it",
+    "duration",
+    "new Intl.DurationFormat(\"it\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 ore e 4 minuti"
+  ],
+  [
+    "it",
+    "digital",
+    "new Intl.DurationFormat(\"it\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "ja",
+    "amount",
+    "new Intl.NumberFormat(\"ja\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "ja",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ja\").format(-2,\"days\")",
+    "2 日前"
+  ],
+  [
+    "ja",
+    "region",
+    "new Intl.DisplayNames([\"ja\"],{type:\"region\"}).of(\"IN\")",
+    "インド"
+  ],
+  [
+    "ja",
+    "duration",
+    "new Intl.DurationFormat(\"ja\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 時間 4 分"
+  ],
+  [
+    "ja",
+    "digital",
+    "new Intl.DurationFormat(\"ja\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "kn",
+    "amount",
+    "new Intl.NumberFormat(\"kn\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "kn",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"kn\").format(-2,\"days\")",
+    "2 ದಿನಗಳ ಹಿಂದೆ"
+  ],
+  [
+    "kn",
+    "region",
+    "new Intl.DisplayNames([\"kn\"],{type:\"region\"}).of(\"IN\")",
+    "ಭಾರತ"
+  ],
+  [
+    "kn",
+    "duration",
+    "new Intl.DurationFormat(\"kn\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 ಗಂಟೆಗಳು, 4 ನಿಮಿಷಗಳು"
+  ],
+  [
+    "kn",
+    "digital",
+    "new Intl.DurationFormat(\"kn\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "ko",
+    "amount",
+    "new Intl.NumberFormat(\"ko\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "ko",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ko\").format(-2,\"days\")",
+    "2일 전"
+  ],
+  [
+    "ko",
+    "region",
+    "new Intl.DisplayNames([\"ko\"],{type:\"region\"}).of(\"IN\")",
+    "인도"
+  ],
+  [
+    "ko",
+    "duration",
+    "new Intl.DurationFormat(\"ko\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2시간 4분"
+  ],
+  [
+    "ko",
+    "digital",
+    "new Intl.DurationFormat(\"ko\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "ml",
+    "amount",
+    "new Intl.NumberFormat(\"ml\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "ml",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ml\").format(-2,\"days\")",
+    "2 ദിവസം മുമ്പ്"
+  ],
+  [
+    "ml",
+    "region",
+    "new Intl.DisplayNames([\"ml\"],{type:\"region\"}).of(\"IN\")",
+    "ഇന്ത്യ"
+  ],
+  [
+    "ml",
+    "duration",
+    "new Intl.DurationFormat(\"ml\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 മണിക്കൂർ, 4 മിനിറ്റ്"
+  ],
+  [
+    "ml",
+    "digital",
+    "new Intl.DurationFormat(\"ml\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "mr",
+    "amount",
+    "new Intl.NumberFormat(\"mr\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$१२,३४५.६७"
+  ],
+  [
+    "mr",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"mr\").format(-2,\"days\")",
+    "२ दिवसांपूर्वी"
+  ],
+  [
+    "mr",
+    "region",
+    "new Intl.DisplayNames([\"mr\"],{type:\"region\"}).of(\"IN\")",
+    "भारत"
+  ],
+  [
+    "mr",
+    "duration",
+    "new Intl.DurationFormat(\"mr\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "२ तास, ४ मिनिटे"
+  ],
+  [
+    "mr",
+    "digital",
+    "new Intl.DurationFormat(\"mr\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "१२:०३:०४.२५"
+  ],
+  [
+    "nl",
+    "amount",
+    "new Intl.NumberFormat(\"nl\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "US$ -12.345,67"
+  ],
+  [
+    "nl",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"nl\").format(-2,\"days\")",
+    "2 dagen geleden"
+  ],
+  [
+    "nl",
+    "region",
+    "new Intl.DisplayNames([\"nl\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "nl",
+    "duration",
+    "new Intl.DurationFormat(\"nl\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 uur en 4 minuten"
+  ],
+  [
+    "nl",
+    "digital",
+    "new Intl.DurationFormat(\"nl\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "pa",
+    "amount",
+    "new Intl.NumberFormat(\"pa\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "pa",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"pa\").format(-2,\"days\")",
+    "2 ਦਿਨ ਪਹਿਲਾਂ"
+  ],
+  [
+    "pa",
+    "region",
+    "new Intl.DisplayNames([\"pa\"],{type:\"region\"}).of(\"IN\")",
+    "ਭਾਰਤ"
+  ],
+  [
+    "pa",
+    "duration",
+    "new Intl.DurationFormat(\"pa\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 ਘੰਟੇ, 4 ਮਿੰਟ"
+  ],
+  [
+    "pa",
+    "digital",
+    "new Intl.DurationFormat(\"pa\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "pl",
+    "amount",
+    "new Intl.NumberFormat(\"pl\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 USD"
+  ],
+  [
+    "pl",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"pl\").format(-2,\"days\")",
+    "2 dni temu"
+  ],
+  [
+    "pl",
+    "region",
+    "new Intl.DisplayNames([\"pl\"],{type:\"region\"}).of(\"IN\")",
+    "Indie"
+  ],
+  [
+    "pl",
+    "duration",
+    "new Intl.DurationFormat(\"pl\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 godziny i 4 minuty"
+  ],
+  [
+    "pl",
+    "digital",
+    "new Intl.DurationFormat(\"pl\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "pt",
+    "amount",
+    "new Intl.NumberFormat(\"pt\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$ 12.345,67"
+  ],
+  [
+    "pt",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"pt\").format(-2,\"days\")",
+    "há 2 dias"
+  ],
+  [
+    "pt",
+    "region",
+    "new Intl.DisplayNames([\"pt\"],{type:\"region\"}).of(\"IN\")",
+    "Índia"
+  ],
+  [
+    "pt",
+    "duration",
+    "new Intl.DurationFormat(\"pt\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 horas e 4 minutos"
+  ],
+  [
+    "pt",
+    "digital",
+    "new Intl.DurationFormat(\"pt\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "pt-PT",
+    "amount",
+    "new Intl.NumberFormat(\"pt-PT\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 US$"
+  ],
+  [
+    "pt-PT",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"pt-PT\").format(-2,\"days\")",
+    "há 2 dias"
+  ],
+  [
+    "pt-PT",
+    "region",
+    "new Intl.DisplayNames([\"pt-PT\"],{type:\"region\"}).of(\"IN\")",
+    "Índia"
+  ],
+  [
+    "pt-PT",
+    "duration",
+    "new Intl.DurationFormat(\"pt-PT\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 horas e 4 minutos"
+  ],
+  [
+    "pt-PT",
+    "digital",
+    "new Intl.DurationFormat(\"pt-PT\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "ro",
+    "amount",
+    "new Intl.NumberFormat(\"ro\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12.345,67 USD"
+  ],
+  [
+    "ro",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ro\").format(-2,\"days\")",
+    "acum 2 zile"
+  ],
+  [
+    "ro",
+    "region",
+    "new Intl.DisplayNames([\"ro\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "ro",
+    "duration",
+    "new Intl.DurationFormat(\"ro\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 ore și 4 minute"
+  ],
+  [
+    "ro",
+    "digital",
+    "new Intl.DurationFormat(\"ro\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "ru",
+    "amount",
+    "new Intl.NumberFormat(\"ru\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 $"
+  ],
+  [
+    "ru",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ru\").format(-2,\"days\")",
+    "2 дня назад"
+  ],
+  [
+    "ru",
+    "region",
+    "new Intl.DisplayNames([\"ru\"],{type:\"region\"}).of(\"IN\")",
+    "Индия"
+  ],
+  [
+    "ru",
+    "duration",
+    "new Intl.DurationFormat(\"ru\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 часа 4 минуты"
+  ],
+  [
+    "ru",
+    "digital",
+    "new Intl.DurationFormat(\"ru\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "sv",
+    "amount",
+    "new Intl.NumberFormat(\"sv\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "−12 345,67 US$"
+  ],
+  [
+    "sv",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"sv\").format(-2,\"days\")",
+    "för 2 dagar sedan"
+  ],
+  [
+    "sv",
+    "region",
+    "new Intl.DisplayNames([\"sv\"],{type:\"region\"}).of(\"IN\")",
+    "Indien"
+  ],
+  [
+    "sv",
+    "duration",
+    "new Intl.DurationFormat(\"sv\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 timmar, 4 minuter"
+  ],
+  [
+    "sv",
+    "digital",
+    "new Intl.DurationFormat(\"sv\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "sw",
+    "amount",
+    "new Intl.NumberFormat(\"sw\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$ 12,345.67"
+  ],
+  [
+    "sw",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"sw\").format(-2,\"days\")",
+    "siku 2 zilizopita"
+  ],
+  [
+    "sw",
+    "region",
+    "new Intl.DisplayNames([\"sw\"],{type:\"region\"}).of(\"IN\")",
+    "India"
+  ],
+  [
+    "sw",
+    "duration",
+    "new Intl.DurationFormat(\"sw\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "saa 2 na dakika 4"
+  ],
+  [
+    "sw",
+    "digital",
+    "new Intl.DurationFormat(\"sw\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "ta",
+    "amount",
+    "new Intl.NumberFormat(\"ta\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "ta",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ta\").format(-2,\"days\")",
+    "2 நாட்களுக்கு முன்"
+  ],
+  [
+    "ta",
+    "region",
+    "new Intl.DisplayNames([\"ta\"],{type:\"region\"}).of(\"IN\")",
+    "இந்தியா"
+  ],
+  [
+    "ta",
+    "duration",
+    "new Intl.DurationFormat(\"ta\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 ம., 4 நிமிடங்கள்"
+  ],
+  [
+    "ta",
+    "digital",
+    "new Intl.DurationFormat(\"ta\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "te",
+    "amount",
+    "new Intl.NumberFormat(\"te\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12,345.67"
+  ],
+  [
+    "te",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"te\").format(-2,\"days\")",
+    "2 రోజుల క్రితం"
+  ],
+  [
+    "te",
+    "region",
+    "new Intl.DisplayNames([\"te\"],{type:\"region\"}).of(\"IN\")",
+    "భారతదేశం"
+  ],
+  [
+    "te",
+    "duration",
+    "new Intl.DurationFormat(\"te\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 గంటలు, 4 నిమిషాలు"
+  ],
+  [
+    "te",
+    "digital",
+    "new Intl.DurationFormat(\"te\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "th",
+    "amount",
+    "new Intl.NumberFormat(\"th\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "th",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"th\").format(-2,\"days\")",
+    "2 วันที่ผ่านมา"
+  ],
+  [
+    "th",
+    "region",
+    "new Intl.DisplayNames([\"th\"],{type:\"region\"}).of(\"IN\")",
+    "อินเดีย"
+  ],
+  [
+    "th",
+    "duration",
+    "new Intl.DurationFormat(\"th\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 ชั่วโมง และ 4 นาที"
+  ],
+  [
+    "th",
+    "digital",
+    "new Intl.DurationFormat(\"th\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "tr",
+    "amount",
+    "new Intl.NumberFormat(\"tr\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-$12.345,67"
+  ],
+  [
+    "tr",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"tr\").format(-2,\"days\")",
+    "2 gün önce"
+  ],
+  [
+    "tr",
+    "region",
+    "new Intl.DisplayNames([\"tr\"],{type:\"region\"}).of(\"IN\")",
+    "Hindistan"
+  ],
+  [
+    "tr",
+    "duration",
+    "new Intl.DurationFormat(\"tr\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 saat 4 dakika"
+  ],
+  [
+    "tr",
+    "digital",
+    "new Intl.DurationFormat(\"tr\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "uk",
+    "amount",
+    "new Intl.NumberFormat(\"uk\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12 345,67 USD"
+  ],
+  [
+    "uk",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"uk\").format(-2,\"days\")",
+    "2 дні тому"
+  ],
+  [
+    "uk",
+    "region",
+    "new Intl.DisplayNames([\"uk\"],{type:\"region\"}).of(\"IN\")",
+    "Індія"
+  ],
+  [
+    "uk",
+    "duration",
+    "new Intl.DurationFormat(\"uk\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 години і 4 хвилини"
+  ],
+  [
+    "uk",
+    "digital",
+    "new Intl.DurationFormat(\"uk\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "ur",
+    "amount",
+    "new Intl.NumberFormat(\"ur\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "‎-$12,345.67"
+  ],
+  [
+    "ur",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"ur\").format(-2,\"days\")",
+    "2 دنوں پہلے"
+  ],
+  [
+    "ur",
+    "region",
+    "new Intl.DisplayNames([\"ur\"],{type:\"region\"}).of(\"IN\")",
+    "بھارت"
+  ],
+  [
+    "ur",
+    "duration",
+    "new Intl.DurationFormat(\"ur\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 گھنٹے، 4 منٹ"
+  ],
+  [
+    "ur",
+    "digital",
+    "new Intl.DurationFormat(\"ur\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "vi",
+    "amount",
+    "new Intl.NumberFormat(\"vi\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-12.345,67 US$"
+  ],
+  [
+    "vi",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"vi\").format(-2,\"days\")",
+    "2 ngày trước"
+  ],
+  [
+    "vi",
+    "region",
+    "new Intl.DisplayNames([\"vi\"],{type:\"region\"}).of(\"IN\")",
+    "Ấn Độ"
+  ],
+  [
+    "vi",
+    "duration",
+    "new Intl.DurationFormat(\"vi\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 giờ, 4 phút"
+  ],
+  [
+    "vi",
+    "digital",
+    "new Intl.DurationFormat(\"vi\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04,25"
+  ],
+  [
+    "zh",
+    "amount",
+    "new Intl.NumberFormat(\"zh\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "zh",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"zh\").format(-2,\"days\")",
+    "2天前"
+  ],
+  [
+    "zh",
+    "region",
+    "new Intl.DisplayNames([\"zh\"],{type:\"region\"}).of(\"IN\")",
+    "印度"
+  ],
+  [
+    "zh",
+    "duration",
+    "new Intl.DurationFormat(\"zh\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2小时4分钟"
+  ],
+  [
+    "zh",
+    "digital",
+    "new Intl.DurationFormat(\"zh\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ],
+  [
+    "zh-Hant",
+    "amount",
+    "new Intl.NumberFormat(\"zh-Hant\",{style:\"currency\",currency:\"USD\"}).format(-12345.67)",
+    "-US$12,345.67"
+  ],
+  [
+    "zh-Hant",
+    "relative",
+    "new Intl.RelativeTimeFormat(\"zh-Hant\").format(-2,\"days\")",
+    "2 天前"
+  ],
+  [
+    "zh-Hant",
+    "region",
+    "new Intl.DisplayNames([\"zh-Hant\"],{type:\"region\"}).of(\"IN\")",
+    "印度"
+  ],
+  [
+    "zh-Hant",
+    "duration",
+    "new Intl.DurationFormat(\"zh-Hant\",{style:\"long\"}).format({hours:2,minutes:4})",
+    "2 小時 4 分鐘"
+  ],
+  [
+    "zh-Hant",
+    "digital",
+    "new Intl.DurationFormat(\"zh-Hant\",{style:\"digital\"}).format({hours:12,minutes:3,seconds:4,milliseconds:250})",
+    "12:03:04.25"
+  ]
+]

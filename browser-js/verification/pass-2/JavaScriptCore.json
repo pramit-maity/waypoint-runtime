@@ -1,0 +1,1155 @@
+{
+  "engine": "JavaScriptCore",
+  "version": "2.54.3",
+  "total": 163,
+  "passed": 160,
+  "cases": [
+    {
+      "section": "Syntax",
+      "name": "Destructuring",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Template literals",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Tagged templates",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Optional chaining",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Nullish coalescing",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Logical assignment",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Rest and spread",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Numeric separators",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "For of",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Optional catch binding",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Unicode identifiers",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Syntax",
+      "name": "Named recursion",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Closures",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Block scopes",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Temporal dead zone",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Arrow lexical this",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Strict this",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Default parameters",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Computed properties",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Prototype inheritance",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Property descriptors",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Object freeze",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Object entries",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Object own",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Object spread",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Scopes and objects",
+      "name": "Null prototype",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Public fields",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Private fields",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Private brand",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Static block",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Inheritance",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Private method",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Get and set",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "New target",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Proxy get",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Revocable proxy",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Reflect construct",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Reflect keys",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Classes and reflection",
+      "name": "Reflect apply",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Safe integer",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Negative zero",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "NaN",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Integer multiply",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Leading zero bits",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Exponent precedence",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "BigInt shifts",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "BigInt truncation",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Mixed BigInt throws",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Decimal parsing",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Precise sum",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Numbers and math",
+      "name": "Float16 rounding",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Sparse holes",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Stable sort",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Map reduce",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Flat map",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Flat depth",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Negative indexing",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Find last",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Find last index",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Immutable sort",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Immutable reverse",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Immutable splice",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Immutable replace",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Array from iterable",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Array from async",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Arrays",
+      "name": "Grouping",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Map identity",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Map groupBy",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Map insert",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Map insert computed",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Set NaN",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Set union",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Set intersect",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Set difference",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Set symmetric difference",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Subset check",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Weak key",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Weak symbols",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Weak reference",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Finalization registry",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Collections",
+      "name": "Symbol registry",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Code points",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Surrogate pair iteration",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Canonical normalization",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "String raw",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Padding",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Replace all",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Malformed surrogate",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Repair surrogate",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Trim unicode",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Unicode case",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Locale case",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Text and Unicode",
+      "name": "Negative string index",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Named captures",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Positive lookbehind",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Negative lookbehind",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Unicode property",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Bengali letters",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Dot all",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Sticky",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Match indices",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Match all",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Unicode sets",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Named backreference",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Escape literal",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Regular expressions",
+      "name": "Inline modifiers",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Typed bytes",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Signed integers",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Big integer arrays",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Typed array copy",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "DataView endian",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "DataView float16",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Float16 array",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Resizable buffers",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "ArrayBuffer transfer",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Hex decoding",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Base64 encoding",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Binary data",
+      "name": "Atomics add",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Generator yield",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Iterator return",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Custom iterator",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Iterator map",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Iterator take",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Iterator drop",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Iterator flat map",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Iterator reduce",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Iterator zip",
+      "pass": false,
+      "value": "",
+      "errors": [
+        "TypeError: Iterator.zip is not a function. (In 'Iterator.zip([[4],[2]])', 'Iterator.zip' is undefined)"
+      ]
+    },
+    {
+      "section": "Iterators and generators",
+      "name": "Async generator",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Async functions",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Promise aggregation",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "All settled",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Any promise",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Promise finally",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Promise resolvers",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Promise try",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Aggregate error",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Error cause",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Error predicate",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Explicit resource management",
+      "pass": false,
+      "value": "",
+      "errors": [
+        "SyntaxError: Unexpected identifier 'resource'"
+      ]
+    },
+    {
+      "section": "Asynchronous and errors",
+      "name": "Disposable stack",
+      "pass": false,
+      "value": "",
+      "errors": [
+        "ReferenceError: Can't find variable: DisposableStack"
+      ]
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "UTC round trip",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "Calendar overflow",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "Invalid dates",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "Temporal leap year",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "Temporal instant",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "Temporal timezone",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "JSON reviver",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "JSON replacer",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "JSON source context",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "Raw JSON",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Dates and JSON",
+      "name": "Encoded URI",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Indian numbering",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Currency formatting",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Date formatting",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Plural rules",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "List formatting",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Collation",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Grapheme segmentation",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Locale canonicalization",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Locale parsing",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Relative time",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Display names",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    },
+    {
+      "section": "Internationalization",
+      "name": "Duration formatting",
+      "pass": true,
+      "value": "true",
+      "errors": []
+    }
+  ]
+}

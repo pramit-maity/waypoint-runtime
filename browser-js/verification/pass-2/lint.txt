@@ -1,0 +1,3 @@
+Formatting passed
+    Checking waypoint-js v0.2.0 (/browser-js)
+    Finished `release` profile [optimized] target(s) in 0.70s

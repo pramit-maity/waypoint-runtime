@@ -1,0 +1,6 @@
+    Finished `release` profile [optimized] target(s) in 0.07s
+  Executable unittests src/lib.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-js/e95da1f513cf8317/out/waypoint_js-e95da1f513cf8317.exe)
+  Executable unittests src/main.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-js/091f51c83ee1b8db/out/waypoint_js-091f51c83ee1b8db.exe)
+  Executable tests/cli.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-js/e0e315892431c842/out/cli-e0e315892431c842.exe)
+  Executable tests/modern.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-js/4539d246612c0d57/out/modern-4539d246612c0d57.exe)
+  Executable tests/runtime.rs (target/x86_64-pc-windows-gnu/release/build/waypoint-js/76718c1eb1139472/out/runtime-76718c1eb1139472.exe)

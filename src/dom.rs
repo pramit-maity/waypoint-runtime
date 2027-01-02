@@ -193,6 +193,13 @@ fn doc_get(k: &str, t: &JsValue, _: &[JsValue], c: &mut Context) -> Ret {
         "readyState" => js(p.ready.get()),
         "URL" | "documentURI" => js(p.base.as_str()),
         "title" => js(title(&p)),
+        "cookie" => js(p
+            .visible_cookies
+            .borrow()
+            .iter()
+            .map(|(k, v)| format!("{k}={v}"))
+            .collect::<Vec<_>>()
+            .join("; ")),
         "characterSet" => js("UTF-8"),
         "visibilityState" => js("visible"),
         "hidden" => false.into(),
@@ -240,6 +247,45 @@ fn room(p: &Page) -> JsResult<()> {
 fn set(k: &str, t: &JsValue, a: &[JsValue], c: &mut Context) -> Ret {
     let p = page(c);
     let n = p.node(id(t)?);
+    if k == "location" {
+        return urls::request("assign", t, a, c);
+    }
+    if k == "cookie" {
+        let raw = arg(a, 0, c)?;
+        if raw.len() > 4096
+            || raw.contains(['\r', '\n', '\0'])
+            || p.document_writes.borrow().len() >= 32
+        {
+            return void();
+        }
+        let mut fields = raw.split(';');
+        let Some((name, value)) = fields.next().unwrap_or_default().split_once('=') else {
+            return void();
+        };
+        let name = name.trim();
+        if name.is_empty() || name.contains(char::is_whitespace) {
+            return void();
+        }
+        let mut deleting = false;
+        for entry in fields {
+            let entry = entry.trim();
+            let (attr, val) = entry.split_once('=').unwrap_or((entry, ""));
+            match attr.trim().to_ascii_lowercase().as_str() {
+                "httponly" | "partitioned" | "domain" => return void(),
+                "secure" if p.base.scheme() != "https" => return void(),
+                "max-age" => deleting = val.trim().parse::<i64>().is_ok_and(|v| v <= 0),
+                "path" if val.starts_with('/') && !p.base.path().starts_with(val) => return void(),
+                _ => {}
+            }
+        }
+        let mut visible = p.visible_cookies.borrow_mut();
+        visible.retain(|(key, _)| key != name);
+        if !deleting && visible.len() < 128 {
+            visible.push((name.into(), value.trim().into()));
+        }
+        p.document_writes.borrow_mut().push(raw);
+        return void();
+    }
     let v = a.get_or_undefined(0);
     if matches!(
         k,
@@ -1028,7 +1074,6 @@ pub(crate) fn install(c: &mut Context) -> JsResult<()> {
             "URL",
             "documentURI",
             "defaultView",
-            "location",
             "activeElement",
             "documentElement",
             "body",
@@ -1042,7 +1087,13 @@ pub(crate) fn install(c: &mut Context) -> JsResult<()> {
         None,
         c,
     )?;
-    access(&doc, &["title"], doc_get, Some(set), c)?;
+    access(
+        &doc,
+        &["title", "cookie", "location"],
+        doc_get,
+        Some(set),
+        c,
+    )?;
     define(
         &c.global_object(),
         "document",

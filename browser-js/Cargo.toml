@@ -1,0 +1,25 @@
+[package]
+name = "waypoint-js"
+version = "0.6.0"
+license-file = "LICENSE"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+description = "Standalone JavaScript component for Waypoint with a Rust embedding API"
+
+[dependencies]
+boa_engine = { path = "vendor/boa_engine", version = "=0.22.0", features = ["experimental", "annex-b", "intl_bundled", "system-time-zone"] }
+boa_gc = "=0.22.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+base64 = "=0.22.1"
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.release]
+opt-level = 1
+strip = true
+codegen-units = 128

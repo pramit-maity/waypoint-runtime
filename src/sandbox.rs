@@ -18,6 +18,8 @@ pub struct Input {
     pub html: String,
     pub resources: Vec<(String, String, String)>,
     pub network: bool,
+    pub policies: Vec<String>,
+    pub visible: String,
     pub run: bool,
     pub code: Option<String>,
     pub clicks: Vec<String>,
@@ -68,8 +70,9 @@ pub fn run(input: Input, net: Network) -> Result<Output, String> {
 
 /// The desktop never passes a page address as a CLI option or a file name.
 pub fn desktop() -> Result<bool, String> {
-    type DesktopInput = (String, String, Vec<(String, String)>);
-    let (addr, html, scripts): DesktopInput = read(&mut std::io::stdin().lock())?;
+    type DesktopInput = (String, String, Vec<(String, String)>, Vec<String>, String);
+    let (addr, html, scripts, policies, visible): DesktopInput =
+        read(&mut std::io::stdin().lock())?;
     let url = Url::parse(&addr).map_err(|e| e.to_string())?;
     if !matches!(url.scheme(), "http" | "https")
         || !url.username().is_empty()
@@ -78,7 +81,10 @@ pub fn desktop() -> Result<bool, String> {
     {
         return Err("invalid document".into());
     }
-    if scripts.len() > 12
+    if visible.len() > 16384
+        || policies.len() > 32
+        || policies.iter().map(String::len).sum::<usize>() > 65536
+        || scripts.len() > 12
         || scripts.iter().any(|(u, body)| {
             body.len() > 2 << 20 || Url::parse(u).map_or(true, |s| s.origin() != url.origin())
         })
@@ -95,7 +101,9 @@ pub fn desktop() -> Result<bool, String> {
             addr,
             html,
             resources,
-            network: true,
+            network: policies.is_empty(),
+            policies,
+            visible,
             run: true,
             code: None,
             clicks: vec![],
@@ -152,7 +160,12 @@ fn session(input: Input, net: Network, live: bool) -> Result<Output, String> {
                     let out = result?;
                     write(
                         &mut std::io::stdout().lock(),
-                        &(&out.html, &out.report["errors"], &out.report["remaining"]),
+                        &(
+                            &out.html,
+                            &out.report["errors"],
+                            &out.report["remaining"],
+                            &out.report["changes"],
+                        ),
                     )?;
                     let Ok(event) = read::<Option<String>>(&mut std::io::stdin().lock()) else {
                         write(&mut sink, &Some("\0"))?;
@@ -208,7 +221,10 @@ fn render() -> Result<Output, String> {
         }
     }
     let mut rt = Runtime::new(&input.addr, &input.html)?;
-    if input.network {
+    rt.seed_cookies(&input.visible);
+    if !input.policies.is_empty() {
+        rt.restrict_scripts(&input.policies);
+    } else if input.network {
         rt.set_transport(Some(Rc::new(exchange)));
         rt.set_socket_transport(Some(Rc::new(|id, cmd| {
             write(&mut std::io::stdout().lock(), &Frame::Socket(id, cmd))?;
@@ -259,7 +275,7 @@ fn render() -> Result<Output, String> {
                 title: rt.title(),
                 value: None,
                 passed: report.passed(),
-                report: serde_json::json!({"errors":report.errors.iter().take(16).map(|s|s.chars().take(240).collect::<String>()).collect::<Vec<_>>(),"remaining":report.remaining}),
+                report: serde_json::json!({"changes":rt.take_document_changes(),"errors":report.errors.iter().take(16).map(|s|s.chars().take(240).collect::<String>()).collect::<Vec<_>>(),"remaining":report.remaining}),
                 html: (previous != html).then(|| html.clone()),
                 policy: policy.into(),
             };

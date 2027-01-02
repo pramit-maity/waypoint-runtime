@@ -30,6 +30,7 @@ mod fetch;
 mod forms;
 pub mod network;
 mod observer;
+mod policy;
 mod shadow;
 pub mod socket;
 mod sw;
@@ -48,6 +49,9 @@ struct Page {
     shadow: shadow::Trees,
     sw: sw::Service,
     base: Url,
+    navigation: RefCell<Option<String>>,
+    visible_cookies: RefCell<Vec<(String, String)>>,
+    document_writes: RefCell<Vec<String>>,
     wrappers: RefCell<HashMap<NodeId, JsObject>>,
     prototypes: RefCell<HashMap<&'static str, JsObject>>,
     facades: RefCell<HashMap<(NodeId, &'static str), JsObject>>,
@@ -81,6 +85,9 @@ impl Page {
             shadow: shadow::Trees::default(),
             sw: sw::Service::default(),
             base: base.clone(),
+            navigation: RefCell::default(),
+            visible_cookies: RefCell::default(),
+            document_writes: RefCell::default(),
             wrappers: RefCell::default(),
             prototypes: RefCell::default(),
             facades: RefCell::default(),
@@ -176,6 +183,7 @@ pub struct Runtime {
     engine: Engine,
     state: Rc<Page>,
     started: bool,
+    restricted: Option<policy::Rules>,
 }
 impl Runtime {
     /// Parse the complete HTML. Scripts remain inert until start.
@@ -201,7 +209,27 @@ impl Runtime {
             engine,
             state,
             started: false,
+            restricted: None,
         })
+    }
+    pub fn restrict_scripts(&mut self, headers: &[String]) {
+        self.engine.disable_string_compilation();
+        self.set_network_enabled(false);
+        self.restricted = Some(policy::Rules::new(headers));
+    }
+    pub fn seed_cookies(&self, visible: &str) {
+        *self.state.visible_cookies.borrow_mut() = visible
+            .split("; ")
+            .filter_map(|x| x.split_once('='))
+            .take(128)
+            .map(|(k, v)| (k.into(), v.into()))
+            .collect();
+    }
+    pub fn take_document_changes(&self) -> (Option<String>, Vec<String>) {
+        (
+            self.state.navigation.take(),
+            self.state.document_writes.take(),
+        )
     }
     /// Evaluate one script and perform a microtask checkpoint.
     pub fn eval(&mut self, code: &str) -> Report {
@@ -294,6 +322,22 @@ impl Runtime {
                 || (s.has_attr("nomodule") && !module)
             {
                 continue;
+            }
+            if let Some(rules) = &self.restricted {
+                if module
+                    || s.has_attr("integrity")
+                    || !rules.permits(&s.attr("nonce").unwrap_or_default(), s.has_attr("src"))
+                {
+                    continue;
+                }
+                if let Some(src) = s.attr("src")
+                    && !state
+                        .base_uri()
+                        .join(&src)
+                        .is_ok_and(|u| u.origin() == state.base.origin())
+                {
+                    continue;
+                }
             }
             let item = (
                 s.id,
